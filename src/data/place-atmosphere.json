@@ -1,0 +1,227 @@
+{
+  "mumbai": {
+    "caption": "Joined shores",
+    "ink": "#566F78",
+    "claimId": "mum-orient",
+    "sourceUrl": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/Environment%20Status%20Report%20%202024-25%20(English).pdf",
+    "shape": "land",
+    "invitation": "Start with the shore. A city joined from seven islands still depends on people whose work keeps it close to the water.",
+    "surface": "#EDF1F2"
+  },
+  "bengaluru": {
+    "caption": "A city of linked tanks",
+    "ink": "#527467",
+    "claimId": "blr-tanks",
+    "sourceUrl": "https://www.downtoearth.org.in/environment/when-lakes-were-tanks-45815",
+    "shape": "ponds",
+    "invitation": "Before the skyline, there were tanks. Follow the connections between stored water, expanding neighbourhoods and the work of repair.",
+    "surface": "#EDF2EE"
+  },
+  "delhi": {
+    "caption": "A river beside successive cities",
+    "ink": "#8D7355",
+    "claimId": "del-hist",
+    "sourceUrl": "https://www.britannica.com/place/Delhi/History",
+    "shape": "arches",
+    "invitation": "Several cities sit within Delhi's story. Read its changing river edge alongside the lives and work that redevelopment can displace.",
+    "surface": "#F3EEE7"
+  },
+  "kolkata": {
+    "caption": "Ponds, work and the city",
+    "ink": "#657D66",
+    "claimId": "kol-ekw",
+    "sourceUrl": "https://rsis.ramsar.org/RISapp/files/RISrep/IN1208RIS.pdf",
+    "shape": "ponds",
+    "invitation": "Here, ponds are part of the city's working system. Begin with the fishers and growers of the East Kolkata Wetlands.",
+    "surface": "#EEF2EA"
+  },
+  "chennai": {
+    "caption": "Shore and marsh",
+    "ink": "#657E8B",
+    "claimId": "chn-brit",
+    "sourceUrl": "https://www.britannica.com/place/Chennai",
+    "shape": "waves",
+    "invitation": "A fishing settlement became a large city. Its shore, rivers and marsh still connect the story of growth to the question of where people live.",
+    "surface": "#EDF1F5"
+  },
+  "hyderabad": {
+    "caption": "A city founded on the Musi",
+    "ink": "#84705D",
+    "claimId": "hyd-brit",
+    "sourceUrl": "https://www.britannica.com/place/Hyderabad-India",
+    "shape": "arches",
+    "invitation": "The Musi runs through the city's founding story and its present arguments. Follow the river without losing sight of the homes beside it.",
+    "surface": "#F2EEE8"
+  },
+  "madurai": {
+    "caption": "Jasmine and working hands",
+    "ink": "#817A5E",
+    "claimId": "mdu-jasmine-area",
+    "sourceUrl": "https://www.newindianexpress.com/states/tamil-nadu/2023/Jul/01/malli-export-needs-push-from-government-says-madurai-flower-exporters-2590169.html",
+    "shape": "flower",
+    "invitation": "Begin with jasmine: a flower, a market and a livelihood. Then follow the water on which the city and its surrounding work depend.",
+    "surface": "#F6F1E9"
+  },
+  "leh": {
+    "caption": "Meltwater and mountain ground",
+    "ink": "#8C8278",
+    "claimId": "leh-water",
+    "sourceUrl": "https://www.mdpi.com/2073-4441/12/6/1698",
+    "shape": "mountain",
+    "invitation": "In this mountain town, water has a season. Look beyond the visitor's view to meltwater, storage and the work of getting through the year.",
+    "surface": "#F0EEEC"
+  },
+  "gangtok": {
+    "caption": "Cardamom in the Sikkim landscape",
+    "ink": "#5E7768",
+    "claimId": "gtk-cardamom",
+    "sourceUrl": "https://bioone.org/journals/mountain-research-and-development/volume-36/issue-3/MRD-JOURNAL-D-14-00122.1/Declining-Large-Cardamom-Production-Systems-in-the-Sikkim-Himalayas/10.1659/MRD-JOURNAL-D-14-00122.1.full",
+    "shape": "leaf",
+    "invitation": "The town belongs to a wider mountain landscape. Cardamom, water supply and the roads into Sikkim open different ways of reading it.",
+    "surface": "#ECF2EE"
+  },
+  "hampi": {
+    "caption": "The Vijayanagara city",
+    "ink": "#92795E",
+    "claimId": "hmp-whc",
+    "sourceUrl": "https://whc.unesco.org/en/list/241/",
+    "shape": "arches",
+    "invitation": "Read the remains of Vijayanagara alongside the people who live and work around them. Heritage is a place to inhabit as well as a place to visit.",
+    "surface": "#F4EDE5"
+  },
+  "shantiniketan": {
+    "caption": "A place made around learning",
+    "ink": "#8B7A63",
+    "claimId": "snt-whc",
+    "sourceUrl": "https://whc.unesco.org/en/list/1375/",
+    "shape": "leaf",
+    "invitation": "A school and an art centre helped shape this place. Its story also belongs to neighbouring Santal communities and people making a living around it.",
+    "surface": "#F3EFE7"
+  },
+  "mawlynnong": {
+    "caption": "Bamboo in everyday care",
+    "ink": "#667C63",
+    "claimId": "maw-c7",
+    "sourceUrl": "https://theprint.in/ground-reports/indias-cleanest-village-mawlynnong-banned-tourists-on-sunday-villagers-need-a-break/2872647/",
+    "shape": "bamboo",
+    "invitation": "Start with the everyday work of care: bamboo bins, paid cleaners and shared decisions. A village's welcome does not make every day a visitor's day.",
+    "surface": "#EFF3EB"
+  },
+  "majuli": {
+    "caption": "Bamboo, clay and river craft",
+    "ink": "#708576",
+    "claimId": "maj-c5",
+    "sourceUrl": "https://thefederal.com/category/features/assam-majuli-worlds-largest-river-island-art-bamboo-mask-193629",
+    "shape": "weave",
+    "invitation": "Bamboo, river clay and skilled hands become masks. Follow that craft into the wider river-island story of work, erosion and continuity.",
+    "surface": "#EDF3F0"
+  },
+  "dhordo": {
+    "caption": "Round homes in a working landscape",
+    "ink": "#A08B70",
+    "claimId": "dho-c3",
+    "sourceUrl": "https://rannutsav.net/about-rann-utsav-tent-city/",
+    "shape": "round",
+    "invitation": "Look beyond the seasonal tent city. Round bhunga homes, crafts and pastoral work belong to a landscape that is lived in year-round.",
+    "surface": "#F6F0E6"
+  },
+  "kumbalangi": {
+    "caption": "Fishing and coir by the backwaters",
+    "ink": "#537D78",
+    "claimId": "kum-c3",
+    "sourceUrl": "https://www.keralatourism.org/destination/kumbalangi-kochi-tourist-village/353/",
+    "shape": "net",
+    "invitation": "Fishing and coir work frame the visitor's backwater view. The same water also shapes residents' access, homes and daily routines.",
+    "surface": "#EBF3F1"
+  },
+  "hiware-bazar": {
+    "caption": "Water held in the land",
+    "ink": "#7F8260",
+    "claimId": "hiw-c2",
+    "sourceUrl": "https://ceecec.net/case-studies/local-governance-and-environment-investments-in-hiware-bazar/",
+    "shape": "terrace",
+    "invitation": "Start with water held in the ground and rules held in common. This village's story asks what makes a shared system work, and for whom.",
+    "surface": "#F1F2E9"
+  },
+  "piplantri": {
+    "caption": "Trees and the girl-child programme",
+    "ink": "#748464",
+    "claimId": "pip-c2",
+    "sourceUrl": "https://www.theguardian.com/global-development/2018/oct/11/my-daughters-memory-indian-village-where-every-girls-life-is-celebrated-trees-planted-piplantri-rajasthan",
+    "shape": "tree",
+    "invitation": "Trees mark the birth of girls here. Read the programme through the work of care and maintenance, without mistaking a tree count for every kind of change.",
+    "surface": "#F0F4EB"
+  },
+  "ziro-valley": {
+    "caption": "Wet rice, fish and field edges",
+    "ink": "#64795B",
+    "claimId": "zir-c1",
+    "sourceUrl": "https://whc.unesco.org/en/tentativelists/5893/",
+    "shape": "terrace",
+    "invitation": "Water moves through wet-rice fields where fish are also raised. Read this Apatani working landscape as a living system, not a festival backdrop.",
+    "surface": "#EDF3E9"
+  },
+  "jaipur": {
+    "caption": "A planned city of streets",
+    "ink": "#A27B69",
+    "claimId": "jp-1",
+    "sourceUrl": "https://whc.unesco.org/en/list/1605/",
+    "shape": "grid",
+    "invitation": "Begin with the planned streets of the walled city. Follow the craft and trade behind its architecture, beyond the colour of its facades.",
+    "surface": "#F7ECE7"
+  },
+  "surat": {
+    "caption": "Threads of a working city",
+    "ink": "#8C7886",
+    "claimId": "su-2",
+    "sourceUrl": "https://www.iimb.ac.in/node/7763",
+    "shape": "weave",
+    "invitation": "Threads and stones pass through skilled hands. Read Surat from its textile and diamond work, then follow what a downturn means at home.",
+    "surface": "#F1ECF2"
+  },
+  "indore": {
+    "caption": "A market city and the Holkars",
+    "ink": "#8C785F",
+    "claimId": "in-11",
+    "sourceUrl": "https://www.britannica.com/place/Indore",
+    "shape": "arches",
+    "invitation": "A trade market grew into the Holkars' capital. Its present civic story is best read through the people and systems doing the everyday work.",
+    "surface": "#F4EEE6"
+  },
+  "kochi": {
+    "caption": "Shore-operated lift nets",
+    "ink": "#5D7E82",
+    "claimId": "ko-12",
+    "sourceUrl": "https://ruralindiaonline.org/article/casting-a-net-in-fort-kochi",
+    "shape": "net",
+    "invitation": "A lift net is a working structure, not only a silhouette. Start with fishing families, then follow the changing water around the city.",
+    "surface": "#EBF2F4"
+  },
+  "varanasi": {
+    "caption": "Looms and the people who weave",
+    "ink": "#8A776E",
+    "claimId": "va-5",
+    "sourceUrl": "https://indianexpress.com/article/express-sunday-eye/hanging-by-a-thread-5615364/",
+    "shape": "weave",
+    "invitation": "Begin at the loom, with the people who turn thread into cloth. The city's visible heritage rests on work whose future is not assured.",
+    "surface": "#F3EDE9"
+  },
+  "bhubaneswar": {
+    "caption": "The long life of Ekamra Kshetra",
+    "ink": "#947E65",
+    "claimId": "bh-8",
+    "sourceUrl": "https://whc.unesco.org/en/tentativelists/5916/",
+    "shape": "arches",
+    "invitation": "Ekamra Kshetra carries a long architectural history. Read its monuments beside the city's trees, street work and changing public space.",
+    "surface": "#F4EFE6"
+  },
+  "dehradun": {
+    "caption": "Fields remembered in the valley",
+    "ink": "#7D8464",
+    "claimId": "de-10",
+    "sourceUrl": "https://india.mongabay.com/2020/02/vanishing-landscape-of-smart-city-dehradun/",
+    "shape": "terrace",
+    "invitation": "Basmati fields survive in the valley's remembered landscape. Follow that memory into the present story of land, rivers and expanding roads.",
+    "surface": "#EEF2E9"
+  }
+}

@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "mumbai",
+    "name": "Mumbai",
+    "hindiName": "मुम्बई",
+    "state": "Maharashtra",
+    "district": "Mumbai City & Mumbai Suburban",
+    "region": "Konkan Coast, Western Ghats foreland",
+    "type": "metropolis",
+    "tier": "Tier 1",
+    "zone": "West",
+    "coordinates": {
+      "lat": 18.9582347,
+      "lng": 72.8319514,
+      "zoom": 11
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Mumbai",
+    "overviewSummary": "Mumbai began as seven islands joined into one; the BMC Health Department estimates 13.11 million people in 2025 at about 27,125 people per sq km (excluding no-development area), with the report giving 458.28 sq km of land in the draft Development Plan 2034 [mum-orient]. Its three divisions differ sharply: the island city covers 72.1 sq km with about 3.25 million people, while the western suburbs hold about 5.82 million over 232.55 sq km [mum-orient]. Mangroves along Thane Creek form a flamingo sanctuary of about 17 sq km with 896 ha of mangrove [mum-mangrove]. The report's own division areas add up to about 483 sq km, so the two area totals are not reconciled in the source [mum-orient].",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "cities_in_motion",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy & Livelihoods",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment & Infrastructure",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment & Ecological Pressures",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Urban Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance & Planning Horizon",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "bengaluru",
+    "name": "Bengaluru",
+    "hindiName": "बेंगलुरु",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "region": "Deccan Plateau, South Karnataka",
+    "type": "metropolis",
+    "tier": "Tier 1",
+    "zone": "South",
+    "coordinates": {
+      "lat": 12.9628957,
+      "lng": 77.57754,
+      "zoom": 11
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Bengaluru",
+    "overviewSummary": "Bengaluru is Karnataka's capital, on a ridge of the Karnataka Plateau at about 949 m above sea level. Kannada-, Telugu- and Tamil-speaking communities meet here. The closely built old town sits among later gridded neighbourhoods; the areas absorbed in 2007 include farmland and green space. Most of the city's water comes from the Kaveri, about 70 km south.\n\nNamma Metro states, as checked on 4 October 2026, that it operates on 96.10 km of line: East-West 49.59 km, North-South 27.36 km and the Yellow Line 19.15 km [blr-metro-96]. Bangalore Urban district produced Rs 11,73,574 crore, 40.4% of Karnataka's GDP in 2024-25, with the state's highest district per capita income at Rs 8,55,960 [blr-gddp].",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "cities_in_motion",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "delhi",
+    "name": "Delhi",
+    "hindiName": "दिल्ली",
+    "state": "Delhi (NCT)",
+    "district": "New Delhi & Central/South/North/East Delhi",
+    "region": "Indo-Gangetic Plain, Northern Ridge",
+    "type": "metropolis",
+    "tier": "Tier 1",
+    "zone": "North",
+    "coordinates": {
+      "lat": 28.7040592,
+      "lng": 77.10249019999999,
+      "zoom": 11
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Delhi",
+    "overviewSummary": "Delhi sits mainly on the west bank of the Yamuna. Old Delhi's narrow lanes reflect the earlier walled city; New Delhi, built as the British Indian capital in the early 20th century, has a more open layout, as do the Civil Lines. New Delhi has been the capital of independent India since 1947. These adjoining urban forms are part of a much larger city and union territory.\n\nDelhi's GSDP is estimated at Rs 13,27,055 crore for 2025-26, a 9.42% rise, per the Economic Survey of Delhi [del-gsdp].",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "cities_in_motion",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "kolkata",
+    "name": "Kolkata",
+    "hindiName": "कोलकाता",
+    "state": "West Bengal",
+    "district": "Kolkata & North/South 24 Parganas",
+    "region": "Lower Gangetic Delta, Hooghly River",
+    "type": "metropolis",
+    "tier": "Tier 1",
+    "zone": "East",
+    "coordinates": {
+      "lat": 22.5743545,
+      "lng": 88.3628734,
+      "zoom": 11
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Kolkata",
+    "overviewSummary": "Kolkata stands on the low east bank of the Hooghly, about 154 km upstream from the Bay of Bengal, at the point where river and sea trade met; marshes and swamps run to its east and the metropolitan area is a strip 5 to 8km wide on either side of the river, with Howrah, Baranagar, South Dum Dum, Behala and Garden Reach among its suburbs [kol-geo]. Most commercial activity gathers in Barabazar, north of the Maidan, and annual rainfall is about 1,625 mm, mostly during June-September [kol-geo].",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "cities_in_motion",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "chennai",
+    "name": "Chennai",
+    "hindiName": "चेन्नई",
+    "state": "Tamil Nadu",
+    "district": "Chennai & Kanchipuram/Tiruvallur/Chengalpattu",
+    "region": "Coromandel Coast, Bay of Bengal",
+    "type": "metropolis",
+    "tier": "Tier 1",
+    "zone": "South",
+    "coordinates": {
+      "lat": 13.0570568,
+      "lng": 80.2098219,
+      "zoom": 11
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Chennai",
+    "overviewSummary": "Chennai sits on the Coromandel Coast, with the Cooum through its centre, the Adyar in the south and the Buckingham Canal along the coast [chn-brit]. It grew without a plan around Fort St. George: industrial areas lie north and northwest, main residential areas west and south, and old villages remain in the centre [chn-geo]. Rain of about 1,250 mm falls mostly from October to mid-December [chn-orient]. Chennai Corporation, set up in 1688, is the oldest surviving municipal body in India per Britannica [chn-geo].",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "cities_in_motion",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "hyderabad",
+    "name": "Hyderabad",
+    "hindiName": "हैदराबाद",
+    "state": "Telangana",
+    "district": "Hyderabad & Rangareddy/Medchal-Malkajgiri",
+    "region": "Deccan Granite Plateau, Musi River Basin",
+    "type": "metropolis",
+    "tier": "Tier 1",
+    "zone": "South",
+    "coordinates": {
+      "lat": 17.406498,
+      "lng": 78.47724389999999,
+      "zoom": 11
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Hyderabad",
+    "overviewSummary": "Hyderabad sits on the Musi River in the Deccan's Telangana Plateau at about 500 m, with a warm monsoonal climate [hyd-geo]. Secunderabad grew north of the old city as a British cantonment [hyd-geo]. It was capital of Andhra Pradesh from 1956 to 2014 and is now Telangana's capital and largest city [hyd-geo]. Telangana's economy was Rs 16,12,579 crore in 2024-25 (state figure) [hyd-it].",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "cities_in_motion",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "jaipur",
+    "name": "Jaipur",
+    "hindiName": "जयपुर",
+    "state": "Rajasthan",
+    "district": "Jaipur",
+    "region": "Aravalli Hills basin, Eastern Rajasthan",
+    "type": "heritage_town",
+    "tier": "Tier 2",
+    "zone": "North",
+    "coordinates": {
+      "lat": 26.9124336,
+      "lng": 75.7872709,
+      "zoom": 12
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Jaipur",
+    "overviewSummary": "Jaipur here means the historic walled city, inscribed by UNESCO in 2019 on 710 ha with a 2,205 ha buffer zone, set within a larger municipal area and district. It was founded in 1727 on a plain, on a grid, by Sawai Jai Singh II with his planner Vidyadhar. The water figures below are for Jaipur district, not the city.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "living_with_landscape",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "surat",
+    "name": "Surat",
+    "hindiName": "सूरत",
+    "state": "Gujarat",
+    "district": "Surat",
+    "region": "South Gujarat, Tapi River Estuary",
+    "type": "large_city",
+    "tier": "Tier 2",
+    "zone": "West",
+    "coordinates": {
+      "lat": 21.1980619,
+      "lng": 72.8297585,
+      "zoom": 12
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Surat",
+    "overviewSummary": "Surat lies near the mouth of the Tapi river on the Gulf of Khambhat in south Gujarat. Surat Municipal Corporation's Census 2011 table, titled 'after extension of city limit in 2020', gives 44,66,826 people, 87.89% literacy and an area of 326.515 sq km; the district had 60,81,322 people. Surat Diamond Bourse holds the Guinness record for the largest office building, 659,611 sq m, achieved on 8 Aug 2023.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "cities_in_motion",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "indore",
+    "name": "Indore",
+    "hindiName": "इन्दौर",
+    "state": "Madhya Pradesh",
+    "district": "Indore",
+    "region": "Malwa Plateau, Central India",
+    "type": "large_city",
+    "tier": "Tier 2",
+    "zone": "Central",
+    "coordinates": {
+      "lat": 22.7195687,
+      "lng": 75.8577258,
+      "zoom": 12
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Indore",
+    "overviewSummary": "Indore is Madhya Pradesh's most populous city and chief commercial centre. CSE's 2009-10 portrait describes drainage running through the Khan and Saraswati rivers and the Piliyakhal Nullah, carrying wastewater north; the Malwa region received under half its average rainfall in 2008, Indore declared a water emergency in 2009, and describes supply through Narmada pipelines at that time (Centre for Science and Environment). Each figure below names its own boundary: the municipal corporation, the district or a single facility. ThePrint (PTI, 2025) reports it was named India's cleanest city for the eighth time in Swachh Survekshan 2024-25, and PIB records it sharing first place with Surat in 2023.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "cities_in_motion",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "kochi",
+    "name": "Kochi",
+    "hindiName": "कोच्चि",
+    "state": "Kerala",
+    "district": "Ernakulam",
+    "region": "Malabar Coast, Vembanad Lagoon",
+    "type": "large_city",
+    "tier": "Tier 2",
+    "zone": "South",
+    "coordinates": {
+      "lat": 9.9312328,
+      "lng": 76.26730409999999,
+      "zoom": 12
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Kochi",
+    "overviewSummary": "Kochi is Kerala's port city on the Vembanad estuary, set among backwaters, islands and the lower Periyar floodplain. The Vembanad-Kol wetland complex covers 1,780 sq km across four districts, and nearly 550 sq km of Vembanad estuary and Kuttanad floodplain marsh has been converted (Kerala State Wetland Authority, 2017). Figures below are stated for the boundary each source uses: Kochi city, Ernakulam district, Chellanam panchayat or the wetland system.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "cities_in_motion",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "varanasi",
+    "name": "Varanasi",
+    "hindiName": "वाराणसी",
+    "state": "Uttar Pradesh",
+    "district": "Varanasi",
+    "region": "Middle Gangetic Plain, Crescent Ganga Basin",
+    "type": "heritage_town",
+    "tier": "Tier 2",
+    "zone": "North",
+    "coordinates": {
+      "lat": 25.3176452,
+      "lng": 82.9739144,
+      "zoom": 12
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Varanasi",
+    "overviewSummary": "Varanasi is a ghat city on the Ganga. Census 2011 counts 3,676,841 people in the district (district administration); Britannica gives the city 1,198,491 and the urban agglomeration 1,432,280. Visitor figures count visits across a boundary the sources do not define: about 8.5 crore visits in 2023, per UP government data reported by The Times of India. The Kashi Vishwanath Dham opened on 13 December 2021.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "living_with_landscape",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "bhubaneswar",
+    "name": "Bhubaneswar",
+    "hindiName": "भुवनेश्वर",
+    "state": "Odisha",
+    "district": "Khordha",
+    "region": "Coastal Plains of Odisha, Daya-Kuakhai River Basin",
+    "type": "large_city",
+    "tier": "Tier 2",
+    "zone": "East",
+    "coordinates": {
+      "lat": 20.2959847,
+      "lng": 85.8246101,
+      "zoom": 12
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Bhubaneswar",
+    "overviewSummary": "Bhubaneswar is Odisha's capital, a planned administrative city of the late 1940s built beside an ancient temple town. Encyclopedia.com's entry (drawing on Ravi Kalia) says it was a temple town before becoming Orissa's capital in 1948 and had never been the region's political capital; it was chosen over neighbouring Cuttack, partly for its religious and cultural standing, and the new capital and old temple town sit side by side. Question of Cities (2023) describes the early city as slow-growing, largely government employees, with open spaces and the forests of Chandaka, Nandankanan and Khandagiri-Udaygiri around it.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "cities_in_motion",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "dehradun",
+    "name": "Dehradun",
+    "hindiName": "देहरादून",
+    "state": "Uttarakhand",
+    "district": "Dehradun",
+    "region": "Doon Valley, Shiwaliks & Lesser Himalayas",
+    "type": "large_city",
+    "tier": "Tier 2",
+    "zone": "North",
+    "coordinates": {
+      "lat": 30.3164945,
+      "lng": 78.03219179999999,
+      "zoom": 12
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Dehradun",
+    "overviewSummary": "Dehradun is Uttarakhand's capital, in the Doon valley between the Ganga and the Yamuna. The Ministry of MSME's district profile, quoting provisional Census 2011 reports, gives the city 578,420 people and 89.32% literacy, and an urban or metropolitan population of 714,223; Mongabay India (2020) reports municipal authorities saying the city had passed 800,000 and civil society groups saying the real pressure is higher. The profile describes publishing services, boarding schools and the Indian Military Academy among its institutions.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "living_with_landscape",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "madurai",
+    "name": "Madurai",
+    "hindiName": "मदुरै",
+    "state": "Tamil Nadu",
+    "district": "Madurai",
+    "region": "Vaigai River Plain, Southern Tamil Nadu",
+    "type": "heritage_town",
+    "tier": "Tier 3",
+    "zone": "South",
+    "coordinates": {
+      "lat": 9.9252007,
+      "lng": 78.1197754,
+      "zoom": 12
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Madurai",
+    "overviewSummary": "Madurai is a temple city on the Vaigai in southern Tamil Nadu. Madurai district had 3,038,252 people in the 2011 Census, 60.78% of them urban, with 83.45% literacy; the corporation city sits inside that district and the GI jasmine belt reaches beyond it. The Centre judged the city too small for a metro under the 2 million rule, using 2011 Census numbers.\n\nCity and district boundaries matter in this dossier: population and industry figures are district-level, the river and sewage figures are city-level, and the jasmine belt spans several districts.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "living_with_landscape",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "leh",
+    "name": "Leh",
+    "hindiName": "लेह",
+    "state": "Ladakh (UT)",
+    "district": "Leh",
+    "region": "Trans-Himalayan Cold Desert, Upper Indus Valley",
+    "type": "hill_town",
+    "tier": "Tier 3",
+    "zone": "North",
+    "coordinates": {
+      "lat": 34.1525864,
+      "lng": 77.57705349999999,
+      "zoom": 12
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Leh",
+    "overviewSummary": "Leh is the district town of Leh district in the Union Territory of Ladakh, on the Indus valley's fluvio-glacial fan. This dossier separates three geographies: Leh town (water, waste, tourism), Leh district (112 inhabited villages) and Changthang (pashmina herders), because numbers for one are often quoted for another.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "living_with_landscape",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "gangtok",
+    "name": "Gangtok",
+    "hindiName": "गैंगटॉक",
+    "state": "Sikkim",
+    "district": "Gangtok",
+    "region": "Eastern Himalayas, Teesta Basin Ridge",
+    "type": "hill_town",
+    "tier": "Tier 3",
+    "zone": "North-East",
+    "coordinates": {
+      "lat": 27.3313512,
+      "lng": 88.6138113,
+      "zoom": 12
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Gangtok",
+    "overviewSummary": "Gangtok is Sikkim's capital and largest town, about 1,650 m above sea level in the eastern Himalaya. Steep roads and buildings on compacted ground shape its urban form. A 2024 state cable-car report studies a 19.28 sq km municipal area with 17 wards. It separately cites Greater Gangtok, a 76.95 sq km planning area from the 2015 draft City Development Plan that includes the urban and rural fringe and satellite settlements. Neither is a district boundary.\n\nGangtok has been Sikkim's capital since 1894, by the palace-side account. Most sourced numbers in this dossier describe Sikkim as a state, not the city, and each is labelled that way.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "living_with_landscape",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "hampi",
+    "name": "Hampi",
+    "hindiName": "हम्पी",
+    "state": "Karnataka",
+    "district": "Vijayanagara (formerly Ballari)",
+    "region": "Deccan Granite Basin, Tungabhadra River",
+    "type": "heritage_town",
+    "tier": "Tier 3",
+    "zone": "South",
+    "coordinates": {
+      "lat": 15.3350132,
+      "lng": 76.46002399999999,
+      "zoom": 12
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Hampi",
+    "overviewSummary": "Hampi sits on the Tungabhadra in Vijayanagara district (formed in 2021 out of Ballari, headquarters Hosapete). Boundaries here come in layers: UNESCO's inscribed property is 4,187.24 hectares, the state-notified core zone is 41.80 sq km, and the HWHAMA local planning area covers about 236 sq km and 29 villages, with buffer and peripheral zones of 1 km each. The Anegundi side across the river is in Koppal district but is managed by the same authority.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "living_with_landscape",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "shantiniketan",
+    "name": "Shantiniketan",
+    "hindiName": "शांतिनिकेतन",
+    "state": "West Bengal",
+    "district": "Birbhum",
+    "region": "Rarh Region, Kopai River Red Laterite Basin",
+    "type": "heritage_town",
+    "tier": "Tier 3",
+    "zone": "East",
+    "coordinates": {
+      "lat": 23.6776471,
+      "lng": 87.6852323,
+      "zoom": 12
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Shantiniketan",
+    "overviewSummary": "Santiniketan is an area in the Bolpur-Sriniketan block of Birbhum district, West Bengal. Visva-Bharati describes it as a slight rise of about 200 feet above sea level between the Ajay river some 3 miles south and the Kopai stream about 2 miles north, with rice fields to the south and eroded khoai land to the north. UNESCO's 2023 inscription covers a property and a narrow buffer zone inside the Visva-Bharati campus, not Bolpur town. On the land itself, Visva-Bharati cites the Birbhum District Gazetteer on forest cover before British rule and says forest loss left the porous soil to dust storms and gully erosion, most visibly on the khoai land to the north. Debendranath's house, built in the early 1860s, gave the place its name; the garden soil was replaced with richer soil brought in, and trees were planted. Tagore later said he chose the site for its closeness to nature.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "living_with_landscape",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "mawlynnong",
+    "name": "Mawlynnong",
+    "hindiName": "मावलिननॉन्ग",
+    "state": "Meghalaya",
+    "district": "East Khasi Hills",
+    "region": "Khasi Hills Escarpment, Indo-Bangla Borderlands",
+    "type": "village",
+    "tier": "Village",
+    "zone": "North-East",
+    "coordinates": {
+      "lat": 25.2013019,
+      "lng": 91.9165043,
+      "zoom": 14
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Mawlynnong",
+    "overviewSummary": "Mawlynnong is a Khasi village in Pynursla Block, East Khasi Hills, Meghalaya. Counts of its size differ by source: the census2011.co.in aggregator, reproducing Census 2011, lists 414 people in 77 houses, almost all Scheduled Tribe; a 2022 paper says about 548 Khasi residents; ThePrint (2026) says 104 households. A visitor in ThePrint's report described a 90-km trip from Shillong.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "places_shaped_by_tourism",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "majuli",
+    "name": "Majuli",
+    "hindiName": "माजुली",
+    "state": "Assam",
+    "district": "Majuli",
+    "region": "Upper Assam Valley, Brahmaputra River Basin",
+    "type": "island_settlement",
+    "tier": "Village",
+    "zone": "North-East",
+    "coordinates": {
+      "lat": 27.0016172,
+      "lng": 94.2242981,
+      "zoom": 11
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Majuli",
+    "overviewSummary": "Majuli is a river island in the Brahmaputra in Assam and, since 2016, a district. The district page gives 139 revenue villages, 21 panchayats and 1,67,304 people (Census 2011); Focus on Geography, citing the Census, counts 243 villages and no urban settlement. It is known as a centre of Sankardeva's neo-Vaishnavite satras, mask making and boat building. India placed it on UNESCO's Tentative List in 2004 (cultural landscape); it has not been inscribed.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "beyond_cities",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "dhordo",
+    "name": "Dhordo",
+    "hindiName": "धोरडो",
+    "state": "Gujarat",
+    "district": "Kutch",
+    "region": "Great Rann of Kutch, Western Desert Borderlands",
+    "type": "village",
+    "tier": "Village",
+    "zone": "West",
+    "coordinates": {
+      "lat": 23.7872556,
+      "lng": 69.512717,
+      "zoom": 13
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Dhordo",
+    "overviewSummary": "Dhordo is a village in Kachchh district, Gujarat, at the edge of the Great Rann and one of 12 Banni villages sampled in an ICAR-led livelihood study. The Rann Utsav tent city, a seasonal festival venue, runs roughly November to March; UN Tourism's 2023 Best Tourism Villages list includes Dhordo (an award description, not an impact assessment).",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "beyond_cities",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "kumbalangi",
+    "name": "Kumbalangi",
+    "hindiName": "कुंबलंगी",
+    "state": "Kerala",
+    "district": "Ernakulam",
+    "region": "Central Kerala Backwaters, Vembanad Lake Periphery",
+    "type": "village",
+    "tier": "Village",
+    "zone": "South",
+    "coordinates": {
+      "lat": 9.8760584,
+      "lng": 76.2870781,
+      "zoom": 14
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Kumbalangi",
+    "overviewSummary": "Kumbalangi is a backwater village in the Kochi area of Kerala, governed by a 17-ward grama panchayat (Onmanorama, 2022). Kerala Tourism calls its 2003 Integrated Tourism Village Project the first of its kind in India, a self-description; the Arya review links it to the Ministry of Tourism and UNDP rural tourism scheme begun in 2003 alongside Aranmula and Balaramapuram.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "beyond_cities",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "hiware-bazar",
+    "name": "Hiware Bazar",
+    "hindiName": "हिवरे बाज़ार",
+    "state": "Maharashtra",
+    "district": "Ahmednagar",
+    "region": "Rain-Shadow Deccan Plateau, Western Maharashtra",
+    "type": "village",
+    "tier": "Village",
+    "zone": "West",
+    "coordinates": {
+      "lat": 19.0680978,
+      "lng": 74.60124549999999,
+      "zoom": 14
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Hiware Bazar",
+    "overviewSummary": "Hiware Bazar is a village about 17 km west of Ahmednagar town in Maharashtra's Ahmednagar district, a rain-shadow district where rainfall is variable and drought common (CEECEC). CEECEC describes 976 ha (70 ha forest, 860 ha private farmland, 8.5 ha panchayat land), about 400 mm of rain in a good monsoon year, and 216 families around 2008; an undated Kalpavriksh profile describes about 1,250 people, not a current count.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "beyond_cities",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "piplantri",
+    "name": "Piplantri",
+    "hindiName": "पिपलांत्री",
+    "state": "Rajasthan",
+    "district": "Rajsamand",
+    "region": "Aravalli Range, Mewar Foothills",
+    "type": "village",
+    "tier": "Village",
+    "zone": "North",
+    "coordinates": {
+      "lat": 25.1116095,
+      "lng": 73.7904396,
+      "zoom": 14
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Piplantri",
+    "overviewSummary": "Piplantri is a village among the Aravalli ranges in Rajsamand district, Rajasthan, reached from Rajsamand city. The BBC describes six connected hamlets on a hill. Hindustan Times (2016) describes a village that went through severe drought and water scarcity and was then cited by district officials as a rainwater model; the Guardian and BBC put the number of trees at about 350,000, with the BBC adding about 1,000 hectares.",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "beyond_cities",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  },
+  {
+    "id": "ziro-valley",
+    "name": "Ziro Valley (Hong Village)",
+    "hindiName": "ज़ीरो घाटी (होंग गाँव)",
+    "state": "Arunachal Pradesh",
+    "district": "Lower Subansiri",
+    "region": "Eastern Himalayan Plateau, Subansiri Basin",
+    "type": "village",
+    "tier": "Village",
+    "zone": "North-East",
+    "coordinates": {
+      "lat": 27.544912,
+      "lng": 93.8196686,
+      "zoom": 13
+    },
+    "editorialTagline": "History, people, livelihoods and change",
+    "heroHeadline": "Ziro Valley (Hong Village)",
+    "overviewSummary": "Ziro Valley in Lower Subansiri, Arunachal Pradesh, is the home of the Apatani people and the subject of India's 2014 UNESCO tentative-list submission, the Apatani Cultural Landscape. EastMojo gives the valley's area as about 297 sq km. Hong is two census villages, Hong I (1,197 people, 181 families) and Hong II (936) per Census 2011 as reproduced by census2011.co.in and arunachal24 (aggregator and press, not the official table).",
+    "curiosityPrompt": "How did this place become what it is, and where could you contribute?",
+    "themes": [],
+    "thematicCollection": "beyond_cities",
+    "quickStats": {
+      "population": "",
+      "populationYear": "",
+      "economyOrScale": "",
+      "definingFeature": ""
+    },
+    "previewHook": "Explore the connected dossier",
+    "definingTension": {
+      "coreTension": "",
+      "evidence": "",
+      "rootCauses": [],
+      "stakeholdersAffected": [],
+      "unresolvedQuestions": []
+    },
+    "sections": {
+      "thePlace": {
+        "id": "the-place",
+        "number": "01",
+        "title": "The Place",
+        "headline": "",
+        "narrative": ""
+      },
+      "whatIsChanging": {
+        "id": "what-is-changing",
+        "number": "02",
+        "title": "What Is Changing",
+        "headline": "",
+        "narrative": ""
+      },
+      "people": {
+        "id": "people",
+        "number": "03",
+        "title": "People",
+        "headline": "",
+        "narrative": ""
+      },
+      "economy": {
+        "id": "economy",
+        "number": "04",
+        "title": "Economy",
+        "headline": "",
+        "narrative": ""
+      },
+      "builtEnvironment": {
+        "id": "built-environment",
+        "number": "05",
+        "title": "Built Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "environment": {
+        "id": "environment",
+        "number": "06",
+        "title": "Environment",
+        "headline": "",
+        "narrative": ""
+      },
+      "cultureAndTourism": {
+        "id": "culture-and-tourism",
+        "number": "07",
+        "title": "Culture & Pulse",
+        "headline": "",
+        "narrative": ""
+      },
+      "governmentAndDevelopment": {
+        "id": "government-and-development",
+        "number": "08",
+        "title": "Governance",
+        "headline": "",
+        "narrative": ""
+      }
+    },
+    "strategicOpportunities": [],
+    "sources": [],
+    "mapPoints": [],
+    "dataCaveats": []
+  }
+]

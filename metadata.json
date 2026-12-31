@@ -1,0 +1,6 @@
+{
+  "name": "Aaina",
+  "description": "आina: India from within — An interactive place-intelligence platform for India, discovering places through people, geography, economy, infrastructure, environment, culture, and challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
