@@ -28,6 +28,7 @@ export function LivePanel({place}: {place: PlaceRecord}) {
   const fresh = live?.stations?.filter(s => now - Date.parse(s.at) < DAY);
   const station = fresh ? nearestStation(place.coordinates, fresh) : null;
   const alerts = live?.alerts?.filter(a => Date.parse(a.until) > now && (a.area.includes(state) || a.issuer.startsWith(state))) ?? [];
+  const saved = (weekly.weeks as Week[]).filter(w => w.places[place.id]).at(-1);
   const history = (weekly.weeks as Week[]).filter(w => w.places[place.id]).slice(-8);
 
   return <section className="live-panel" aria-label={`Latest government readings for ${place.name}`}>
@@ -37,7 +38,7 @@ export function LivePanel({place}: {place: PlaceRecord}) {
     {live && <div className="live-grid">
       <div>
         <h3>Air quality</h3>
-        {!live.stations ? <p>The CPCB feed isn't responding at the moment.</p>
+        {!live.stations ? saved ? <><p className="live-value">{saved.places[place.id].aqi} <span>{band(saved.places[place.id].aqi)}</span></p><p>Last saved reading, {day(saved.date)}, from {saved.places[place.id].station}. The live CPCB feed isn't responding at the moment.</p></> : <p>The CPCB feed isn't responding at the moment.</p>
           : station ? <><p className="live-value">{station.aqi} <span>{band(station.aqi)}</span></p><p>Main pollutant: {station.pollutant}. Measured at {station.name}, about {station.km} km away, {when(station.at)}.</p></>
           : <p>No official station within {MAX_KM} km is reporting, so no reading is shown.</p>}
         <a href="https://airquality.cpcb.gov.in/AQI_India/" target="_blank" rel="noopener noreferrer">Central Pollution Control Board</a>
