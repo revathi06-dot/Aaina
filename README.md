@@ -44,7 +44,7 @@ Three rules shape what appears on the site:
 
 | What | How often | Source |
 |---|---|---|
-| Air quality near each place | Every hour | Central Pollution Control Board |
+| Air quality near each place | Hourly when the feed answers, otherwise the last saved reading with its date | Central Pollution Control Board |
 | Disaster alerts for the state | As they are issued | National Disaster Management Authority |
 | Week-by-week air quality record | Every Monday | A GitHub Action saves the readings |
 | Broken links and claims due for review | Every Monday | Listed in [`docs/weekly-check.md`](docs/weekly-check.md) |
@@ -53,7 +53,8 @@ The weekly job never edits a claim or a root cause. A person reviews those.
 
 ## Limits
 
-- Air quality and alerts are live. The research, figures and root causes are dated, and each shows the period it covers.
+- Disaster alerts are live. The air quality feed often does not answer cloud servers, so the site may show a saved reading, and the Monday record can miss a week.
+- The research, figures and root causes are dated, and each shows the period it covers.
 - Five places have no official air quality station within 50 km, so no reading is shown there.
 - More than half of the root causes are our reading of the evidence, not a finding by a source. Very few entries have a measured impact.
 - Some official figures are old. The census figures used here are from 2011.
