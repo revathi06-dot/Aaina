@@ -4,7 +4,7 @@ export const CPCB_URL = 'https://airquality.cpcb.gov.in/caaqms/rss_feed';
 export const NDMA_URL = 'https://sachet.ndma.gov.in/cap_public_website/FetchAllAlertDetails';
 
 const get = async url => {
-  const r = await fetch(url, {signal: AbortSignal.timeout(8000), headers: {'user-agent': 'Mozilla/5.0 (compatible; atlas-feed-reader)'}});
+  const r = await fetch(url, {signal: AbortSignal.timeout(4000), headers: {'user-agent': 'Mozilla/5.0 (compatible; atlas-feed-reader)'}});
   if (!r.ok) throw new Error(`${r.status} from ${new URL(url).host}`);
   return r;
 };
