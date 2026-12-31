@@ -10,10 +10,22 @@ const today = new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10);
 const navigation = Object.values(read('../src/data/places/navigation.json'));
 const records = read('../src/data/evidence/records.json');
 const REVIEW_DAYS = 90;
+const SITE_FEED = 'https://aaina-gilt.vercel.app/api/live';
+
+// CPCB does not answer GitHub's servers, so use the site's own feed, which runs in Mumbai, and go direct as a backup.
+async function stationsNow() {
+  try {
+    const r = await fetch(SITE_FEED, {signal: AbortSignal.timeout(20000)});
+    const stations = r.ok ? (await r.json()).stations : null;
+    if (stations?.length) return stations;
+    console.log('Site feed gave no stations, trying CPCB directly.');
+  } catch (e) { console.log('Site feed failed, trying CPCB directly:', e.message); }
+  return readStations();
+}
 
 let airNote;
 try {
-  const stations = (await readStations()).filter(s => Date.now() - Date.parse(s.at) < 86400000);
+  const stations = (await stationsNow()).filter(s => Date.now() - Date.parse(s.at) < 86400000);
   const places = {};
   for (const p of navigation) {
     const s = nearestStation(p.coordinates, stations);
