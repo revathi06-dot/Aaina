@@ -84,6 +84,13 @@
             "mumbai-pca-2011"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "Mumbai Live (Jan 2026) reports that 1,063 people died crossing suburban railway tracks in 2025, about half of all recorded deaths, and 525 died after falling from moving trains, which it links to overcrowding. Experts suggested automatic doors on non-air-conditioned trains.",
+          "claimIds": [
+            "mum-rail-causes"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -150,6 +157,16 @@
             "mum-koli-t2s"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Rehousing in Dharavi turns on which floor a household lives on and when it arrived. Homes were built upward on scarce land, so a rule that favours the ground floor treats neighbours in the same building differently.",
+          "claimIds": [
+            "mum-dharavi-survey",
+            "mum-dharavi-area"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -252,6 +269,25 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "Fishing households are earning less. A study commissioned by the city found the average daily income of surveyed fishers roughly halved around the Coastal Road works.",
+          "claimIds": [
+            "mum-tiss"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Small-boat fishing is being squeezed from several sides at once: competition from large trawlers, pollution, climate uncertainty and urbanisation. High-interest loans leave some households little room to absorb a bad season.",
+          "claimIds": [
+            "mum-koli-t2s",
+            "mum-koli"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "environment": {
@@ -339,6 +375,26 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "The city's inshore waters support less fishing than before. Surveyed non-mechanised boats saw their daily catch fall from 14 kg to 7 kg.",
+          "claimIds": [
+            "mum-tiss"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Mumbai was made by joining seven islands and now holds about 27,125 people per sq km. With so little land, new roads and buildings push towards the shore, where fishing villages and mangroves already are.",
+          "claimIds": [
+            "mum-orient",
+            "mum-koli-t2s",
+            "mum-tiss"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "governance": {
@@ -408,6 +464,13 @@
             "mumbai-pca-2011"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "Mumbai Live (Jan 2026) reports that 1,063 people died crossing suburban railway tracks in 2025, about half of all recorded deaths, and 525 died after falling from moving trains, which it links to overcrowding. Experts suggested automatic doors on non-air-conditioned trains.",
+          "claimIds": [
+            "mum-rail-causes"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -471,6 +534,16 @@
             "mum-koli-t2s"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "On the railway, crossing the tracks caused about half of all deaths in 2025, and falls from crowded trains caused 525 more. These are the immediate causes. The report doesn't establish why so many people cross on foot.",
+          "claimIds": [
+            "mum-rail-causes",
+            "mum-rail-deaths"
+          ],
+          "kind": "sourced"
         }
       ]
     }
@@ -541,6 +614,24 @@
           ],
           "kind": "sourced"
         }
+      ],
+      "Problems": [
+        {
+          "text": "Garment work, done mostly by women, stays low paid. One worker with 35 years in factories earned Rs 12,800 a month in 2025.",
+          "claimIds": [
+            "blr-garment"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Factories here sew for large global brands, whose orders can move or shrink, as the recent US tariffs showed. That leaves workers with little bargaining power over pay.",
+          "claimIds": [
+            "blr-garment"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "business": {
@@ -605,6 +696,24 @@
             "blr-borewell"
           ],
           "kind": "sourced"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "Income is concentrated. Bangalore Urban district alone produced 40.4% of the state's economy in 2024-25, with nearly twice the state's average income per person.",
+          "claimIds": [
+            "blr-gddp"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Growth in Karnataka is led by IT, biotechnology and high-technology services, and these cluster in the capital. Other districts have fewer of the industries that raise incomes fastest.",
+          "claimIds": [
+            "blr-gddp"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -734,6 +843,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Experts trace the state of Bellandur and Varthur to sewage entering storm drains, silt, narrowed drainage channels and encroachment. The lakes are old tanks made by damming flow, so what enters the drains upstream collects in them.",
+          "claimIds": [
+            "blr-lakes",
+            "blr-tanks"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "governance": {
@@ -861,6 +980,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Responsibility is divided. One agency is custodian of the lakes, another holds the restoration money, and others handle water and pollution. Seven years after the tribunal's order, no single body had to finish the job.",
+          "claimIds": [
+            "blr-lakes",
+            "blr-bet"
+          ],
+          "kind": "analysis"
+        }
       ]
     }
   },
@@ -959,6 +1088,26 @@
             "del-farmers"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "Many residents live without secure housing. The 2011 census counted 17.85 lakh people in slums, and unauthorised colonies grew outside the city's plan.",
+          "claimIds": [
+            "del-slum-2011",
+            "del-unauth"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Unauthorised colonies grew because the market offered too little affordable housing, according to researchers who worked with residents. The city's population had also jumped after Partition, when about 4.7 lakh refugees arrived.",
+          "claimIds": [
+            "del-unauth",
+            "del-partition"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -1087,6 +1236,15 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Treatment capacity built for industry sits idle: 67% of common effluent plant capacity was unused in the 2026 survey. This points to a failure in connecting and running plants, more than a shortage of them.",
+          "claimIds": [
+            "del-econsurvey"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "environment": {
@@ -1123,6 +1281,13 @@
           "text": "Britannica: Delhi is a city and union territory in north-central India made up of Old Delhi in the north, the historic city, and New Delhi in the south, capital of India since 1947 and built in the early 20th century as the capital of British India; it sits astride, but mainly on the west bank of, the Yamuna River. Old Delhi's streets reflect earlier defence needs and are narrow and winding, much of it reachable only on foot, while the Civil Lines in the north and New Delhi in the south are more open.",
           "claimIds": [
             "del-geo"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "The Tribune (1 Dec 2026) reports that Delhi's new sewage treatment plants are expected to take another two to two-and-a-half years to become operational. Until then the government has begun treating sewage inside drains, starting with a Rs 5.31 crore trial on the Defence Colony drain, with payment tied to water quality.",
+          "claimIds": [
+            "del-insitu"
           ],
           "kind": "sourced"
         }
@@ -1201,6 +1366,17 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "The river receives what 22 drains carry into a short stretch between Wazirabad and Okhla. More than a quarter of sewage treatment capacity goes unused, so a large part of the problem is getting sewage to the plants. New plants are still at least two years away.",
+          "claimIds": [
+            "del-econsurvey",
+            "del-sewage",
+            "del-insitu"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "governance": {
@@ -1223,6 +1399,13 @@
           "text": "Social Design Collaborative's 2022 bottom-up mapping of Yamuna floodplain farming households (with the Main Bhi Dilli campaign): 4,845 households with farming as a livelihood and 4,505 with daily wage workers recorded; farming run through a cooperative framework since 1949; campaign advocacy contributed to Draft Delhi Master Plan 2041 recognising farming as permissible in the floodplain.",
           "claimIds": [
             "del-farmers"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "The Tribune (1 Dec 2026) reports that Delhi's new sewage treatment plants are expected to take another two to two-and-a-half years to become operational. Until then the government has begun treating sewage inside drains, starting with a Rs 5.31 crore trial on the Defence Colony drain, with payment tied to water quality.",
+          "claimIds": [
+            "del-insitu"
           ],
           "kind": "sourced"
         }
@@ -1290,6 +1473,16 @@
             "del-farmers"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Spending has gone into plants, and nine Yamuna projects are listed as complete, yet capacity stays unused. A finished project does not by itself mean that sewage reaches the plant and is treated.",
+          "claimIds": [
+            "del-sewage",
+            "del-econsurvey"
+          ],
+          "kind": "analysis"
         }
       ]
     }
@@ -1365,6 +1558,26 @@
             "kol-hc"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "More than 20,000 households live within the wetland complex that treats the city's sewage, and that land is under heavy pressure from urban expansion.",
+          "claimIds": [
+            "kol-ekw-hist",
+            "kol-ekw-link"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The wetland's edge became the place for the city to grow. About 1,000 hectares were reclaimed for Salt Lake after refugees arrived at independence, and more water bodies were later filled for paddy.",
+          "claimIds": [
+            "kol-ekw-hist",
+            "kol-brit"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -1459,6 +1672,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "The wetland saves the city the cost of sewage plants and supports fish and vegetable farming, but the sources show no payment for that service to the people who maintain it. That may make building on the land look more profitable than keeping it wet.",
+          "claimIds": [
+            "kol-ekw",
+            "kol-ekw-link"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "environment": {
@@ -1549,6 +1772,16 @@
             "kol-hc"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The wetland's own Ramsar record names urban expansion as the source of intense encroachment. The city sits on a low riverbank with marsh to its east, so it has been spreading onto wet ground.",
+          "claimIds": [
+            "kol-ekw-link",
+            "kol-geo"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -1661,6 +1894,15 @@
             "kol-hc"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The High Court was told that the state lacks the infrastructure to remove 505 unauthorised constructions. Rules exist, but the capacity to enforce them hasn't matched the pace of building.",
+          "claimIds": [
+            "kol-hc"
+          ],
+          "kind": "sourced"
         }
       ]
     }
@@ -1820,6 +2062,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "The city grew without a plan, and poorer families settled along rivers that flood. After 2015, moving them away reduced one risk but put many far from work they used to walk to.",
+          "claimIds": [
+            "chn-orient",
+            "chn-perum"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "business": {
@@ -1917,6 +2169,25 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "Resettled families were moved far from their work. A rights group argues that distant sites strain incomes, because most residents of informal settlements walk to work.",
+          "claimIds": [
+            "chn-perum"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Families were moved to large sites away from the settlements they had worked from, and closeness to jobs appears to have counted for less. New factory work has meanwhile grown at Sriperumbudur, outside the city.",
+          "claimIds": [
+            "chn-perum",
+            "chn-sripe"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "environment": {
@@ -1982,6 +2253,13 @@
             "chn-marsh-role"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "Citizen Matters (Oct 2026) reports that the state wetlands authority told the Madras High Court on 9 October that the marsh's interim zone of influence is 36 survey numbers covering 128.19 hectares, against a 2025 tribunal order stopping approvals within one kilometre. It says a 306 sq km basin drains into the marsh and that the water has only one way out, a small gap called Okkiyam Madavu.",
+          "claimIds": [
+            "chn-zoi"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -2038,6 +2316,17 @@
             "chn-marsh-role"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "A basin of 306 sq km drains into the marsh, and water leaves through one small gap. Building over a marsh that works as a sponge removes storage from a system with almost no other outlet.",
+          "claimIds": [
+            "chn-zoi",
+            "chn-marsh-role",
+            "chn-pall-area"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -2135,6 +2424,13 @@
             "chennai-pca-2011"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "Citizen Matters (Oct 2026) reports that the state wetlands authority told the Madras High Court on 9 October that the marsh's interim zone of influence is 36 survey numbers covering 128.19 hectares, against a 2025 tribunal order stopping approvals within one kilometre. It says a 306 sq km basin drains into the marsh and that the water has only one way out, a small gap called Okkiyam Madavu.",
+          "claimIds": [
+            "chn-zoi"
+          ],
+          "kind": "sourced"
         }
       ],
       "Interventions": [
@@ -2146,6 +2442,26 @@
             "chn-ennore-aid"
           ],
           "kind": "sourced"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "The marsh that absorbs south Chennai's floodwater still has no settled protection boundary, leaving both residents and builders in court.",
+          "claimIds": [
+            "chn-pall-resp",
+            "chn-zoi"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Permissions were granted before anyone fixed the marsh's boundary and zone of influence. Without an agreed map, each new building becomes a separate court dispute.",
+          "claimIds": [
+            "chn-pall-resp",
+            "chn-zoi"
+          ],
+          "kind": "analysis"
         }
       ]
     }
@@ -2188,6 +2504,13 @@
           "text": "Census 2011 Primary Census Abstract counted 3,943,323 people in 849,051 households for Hyderabad district (2011); district only; GHMC city area extends into Rangareddy. This is an actual 2011 count, not a current estimate.",
           "claimIds": [
             "hyderabad-pca-2011"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "In March 2026 the campaign group Musi Jan Andolan asked for the full project report, not only phase 1, to be published in English, Telugu and Urdu with river boundary and buffer maps and 60 days for objections. It wants industrial pollution controlled without evictions. It says the Deputy Chief Minister promised dialogue and no forcible displacement. This is the campaign's account.",
+          "claimIds": [
+            "hyd-dpr"
           ],
           "kind": "sourced"
         }
@@ -2252,6 +2575,16 @@
             "hyd-musi"
           ],
           "kind": "expected"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Families on the Musi riverbed trace their presence to land given to cultivators under the Asaf Jahi rulers. The project treats the same ground as an obstruction, so old occupation and new river limits collide.",
+          "claimIds": [
+            "hyd-musi",
+            "hyd-dpr"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -2348,6 +2681,17 @@
             "hyd-gddp"
           ],
           "kind": "expected"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "IT and other services cluster around Hyderabad and Rangareddy, close to the city's universities. Districts without that base have fewer ways to catch up.",
+          "claimIds": [
+            "hyd-gddp",
+            "hyd-it",
+            "hyd-econ-brit"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -2526,6 +2870,13 @@
             "hyd-econ-brit"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "In March 2026 the campaign group Musi Jan Andolan asked for the full project report, not only phase 1, to be published in English, Telugu and Urdu with river boundary and buffer maps and 60 days for objections. It wants industrial pollution controlled without evictions. It says the Deputy Chief Minister promised dialogue and no forcible displacement. This is the campaign's account.",
+          "claimIds": [
+            "hyd-dpr"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -2595,6 +2946,17 @@
             "hyd-tnm"
           ],
           "kind": "expected"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Clearance moved faster than disclosure. Demolitions began in October 2024, while campaigners were still asking for the full project report in March 2026, and the High Court questioned lake-boundary evidence and short notices.",
+          "claimIds": [
+            "hyd-musi",
+            "hyd-hydraa",
+            "hyd-dpr"
+          ],
+          "kind": "analysis"
         }
       ]
     }
@@ -2747,6 +3109,24 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "The Saurashtrian community's handloom craft, including Sungudi tie-dye, is fading, according to an artisan quoted by The Hindu.",
+          "claimIds": [
+            "mdu-saurashtra"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Handloom work competes with other textile, sari and jewellery trades that the same community has moved into. When younger people have better options, a slow craft loses its workers first.",
+          "claimIds": [
+            "mdu-saurashtra"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "business": {
@@ -2886,6 +3266,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Jasmine must be sold fresh, and supply halves in some months. Growers can't store the crop to wait for a better price, so the price can fall from Rs 3,000 to Rs 250 a kilo within a day.",
+          "claimIds": [
+            "mdu-jasmine-area",
+            "mdu-pari"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "environment": {
@@ -2942,6 +3332,13 @@
           "text": "Madurai district's official website gives this history. Legend names a forest, Kadambavanam, cleared by King Kulasekara Pandya, who built a temple with the city planned around it. It says Megasthenes visited in the 3rd century BC, Romans and Greeks traded with the Pandya kings, and the city flourished until the Cholas took it in the 10th century (Cholas ruled from 920 AD). Pandyas regained the kingdom in 1223 AD. Malik Kafur raided the city in April 1311 and in 1323 it became a province of the Delhi empire. Vijayanagara captured it in 1371 and left it to Nayak governors, who became independent after Krishnadevaraya died in 1530. Thirumalai Nayak (1623-1659) built the Nayak Palace in 1636 with an Italian architect and is credited with the Meenakshi temple's Raja Gopuram and the Pudu Mandapam. The British appointed representatives in 1781 and George Procter was the first collector. The district was bifurcated in 1984 (Dindigul) and 1997 (Theni).",
           "claimIds": [
             "mdu-history"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "Asianet Newsable (Mar 2026) reports that residents listed inadequate underground drainage, poor roads and weak waste management as long-pending problems. Untreated sewage from stormwater drains flows into the Vaigai at several points, including Azhwarpuram and Anna Nagar, and residents say controls on dumping are not consistently enforced.",
+          "claimIds": [
+            "mdu-civic"
           ],
           "kind": "sourced"
         }
@@ -3015,6 +3412,17 @@
             "mdu-pari"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "A 2020 account attributes the dry river to encroachment at its origin, sewage release and decades without desiltation. Sewage continues to enter because the underground drainage is inadequate.",
+          "claimIds": [
+            "mdu-vaigai-dry",
+            "mdu-civic",
+            "mdu-sewage"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -3097,6 +3505,13 @@
             "madurai-pca-2011"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "Asianet Newsable (Mar 2026) reports that residents listed inadequate underground drainage, poor roads and weak waste management as long-pending problems. Untreated sewage from stormwater drains flows into the Vaigai at several points, including Azhwarpuram and Anna Nagar, and residents say controls on dumping are not consistently enforced.",
+          "claimIds": [
+            "mdu-civic"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -3171,6 +3586,17 @@
             "mdu-pari"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The sewer network needs a multi-year overhaul costing Rs 2,500 crore, while visible riverbank works came sooner. For the metro, a national population threshold decided the outcome, whatever the local need.",
+          "claimIds": [
+            "mdu-sewage",
+            "mdu-civic",
+            "mdu-metro"
+          ],
+          "kind": "analysis"
         }
       ]
     }
@@ -3258,6 +3684,13 @@
             "leh-pca-2011"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "Matrix News (24 Dec 2026) reports that talks between Ladakh's groups and the Centre stalled in October 2026 after the Leh Apex Body and Kargil Democratic Alliance rejected a Home Ministry draft as a departure from earlier promises. Talks are unlikely to resume until the High Powered Committee is reconstituted to include chief executive councillors from eight hill councils.",
+          "claimIds": [
+            "leh-talks"
+          ],
+          "kind": "sourced"
         }
       ],
       "Stakeholders": [
@@ -3269,6 +3702,26 @@
             "leh-politics"
           ],
           "kind": "sourced"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "Trust between Ladakh's groups and the Centre has broken down. A September 2025 protest turned deadly, and talks stalled again in October 2026.",
+          "claimIds": [
+            "leh-protest",
+            "leh-talks"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The disagreement is about who decides Ladakh's future. It became a Union Territory in 2019, and its groups want statehood and constitutional safeguards. They rejected the October 2026 draft as a departure from earlier promises.",
+          "claimIds": [
+            "leh-politics",
+            "leh-talks"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -3354,6 +3807,26 @@
             "leh-plastic"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "Tourism brings about half of Ladakh's income by one estimate, but the season is short, and most food is brought in from outside.",
+          "claimIds": [
+            "leh-livelihoods",
+            "leh-tourists"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Leh's economy shifted from irrigated farming and herding towards summer tourism. Visitors come mostly in summer, so relying more on tourism ties income to a few months and to events that keep visitors away.",
+          "claimIds": [
+            "leh-livelihoods",
+            "leh-tourists"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -3458,6 +3931,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "The aquifer refills almost entirely from meltwater, while hotels and guesthouses use more water than homes. Most large hotels relied on soak pits in 2018, so the same ground supplies water and receives waste.",
+          "claimIds": [
+            "leh-water",
+            "leh-waste"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "governance": {
@@ -3549,6 +4032,13 @@
             "leh-pca-2011"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "Matrix News (24 Dec 2026) reports that talks between Ladakh's groups and the Centre stalled in October 2026 after the Leh Apex Body and Kargil Democratic Alliance rejected a Home Ministry draft as a departure from earlier promises. Talks are unlikely to resume until the High Powered Committee is reconstituted to include chief executive councillors from eight hill councils.",
+          "claimIds": [
+            "leh-talks"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -3586,6 +4076,16 @@
             "leh-plastic"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Rules came before the means to enforce them. Hotels with 20 or more rooms had to run treatment plants, yet only two did in 2018, and visitor numbers had already grown more than fourfold in eight years.",
+          "claimIds": [
+            "leh-water",
+            "leh-tourists"
+          ],
+          "kind": "analysis"
         }
       ]
     }
@@ -3677,6 +4177,27 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "Households had water only once a day in early 2026, and a September landslide broke three supply pipelines.",
+          "claimIds": [
+            "gtk-water",
+            "gtk-lingding"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Homes depend on hill sources that shrink without winter rain, and on pipes that cross slopes prone to landslides. A dry winter or a single landslide therefore reaches the tap quickly.",
+          "claimIds": [
+            "gtk-phed",
+            "gtk-lingding",
+            "gtk-water"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "business": {
@@ -3721,6 +4242,15 @@
           ],
           "kind": "sourced"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Farmers and key informants attribute the cardamom collapse to disease, dry spells and loss of pollinators. Some also point to ageing plantations and weak planting material, though growers largely did not.",
+          "claimIds": [
+            "gtk-cardamom"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "environment": {
@@ -3755,6 +4285,20 @@
             "gtk-chron"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "The Sikkim Chronicle (Feb 2026) reports a public notice in which the water department linked the shortage to a winter with no significant rain between November 2025 and February 2026, made worse by climate change. A project funded by the Asian Development Bank to bring water from Bhusuk Khola was described as at an advanced stage.",
+          "claimIds": [
+            "gtk-phed"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "ANI (17 Sept 2026) reports that a landslide after heavy rain at Lingding, Tadong, damaged a house, cut the road for several hours and broke three major water pipelines.",
+          "claimIds": [
+            "gtk-lingding"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -3776,6 +4320,16 @@
             "gtk-organic",
             "gtk-water",
             "gtk-rail",
+            "gtk-slope"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The water department linked the 2026 shortage to a winter without significant rain, made worse by climate change. On the highway, studies found slopes cut for the road are prone to several kinds of failure.",
+          "claimIds": [
+            "gtk-phed",
             "gtk-slope"
           ],
           "kind": "sourced"
@@ -3868,6 +4422,20 @@
             "gangtok-pca-2011"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "The Sikkim Chronicle (Feb 2026) reports a public notice in which the water department linked the shortage to a winter with no significant rain between November 2025 and February 2026, made worse by climate change. A project funded by the Asian Development Bank to bring water from Bhusuk Khola was described as at an advanced stage.",
+          "claimIds": [
+            "gtk-phed"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "ANI (17 Sept 2026) reports that a landslide after heavy rain at Lingding, Tadong, damaged a house, cut the road for several hours and broke three major water pipelines.",
+          "claimIds": [
+            "gtk-lingding"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -3942,6 +4510,16 @@
             "gtk-cardamom"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The city grew along steep roads, and its planning area now extends well beyond the municipal limits. Extra supply from Bhusuk Khola was still a project when the sources ran low.",
+          "claimIds": [
+            "gtk-geo",
+            "gtk-phed"
+          ],
+          "kind": "analysis"
         }
       ]
     }
@@ -4046,6 +4624,13 @@
             "hampi-pca-2011"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "LiveLaw (Oct 2026) reports that the Karnataka High Court quashed 24-hour demolition notices served on homestay operators at Sanapura and Hanumanahalli, after they undertook to stop commercial activity and to apply for permission to the revenue and heritage authorities.",
+          "claimIds": [
+            "hmp-hc2026"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -4125,6 +4710,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "People have lived and traded among the ruins, but the law protects a monument landscape. Residents were treated as encroachers, and one anthropologist argues that everyday trade didn't fit official ideas of heritage.",
+          "claimIds": [
+            "hmp-eviction",
+            "hmp-evict-acad"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "business": {
@@ -4140,6 +4735,13 @@
           "text": "A 2016 anthropology paper says Hampi's villagers were 'farmers-turned-small entrepreneurs reliant on tourism' and that since 2011 authorities evicted residents and demolished homes and businesses, calling them illegal encroachers; Writ Petition 29843/2009 was the legal basis cited. A second paper by the same field site argues the bazaar was targeted because informal tourism trade confused official categories of what heritage should look like ('taxonomic panic'); that reading is the author's interpretation.",
           "claimIds": [
             "hmp-evict-acad"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "Asianet Newsable (Aug 2026) reports that Karnataka's Upa Lokayukta opened a case after reportedly finding more than 250 unauthorised homestays across Hampi's core, buffer and peripheral zones, and sought explanations from more than 53 officials across several departments.",
+          "claimIds": [
+            "hmp-homestays"
           ],
           "kind": "sourced"
         }
@@ -4219,6 +4821,18 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Villagers moved from farming to tourism, but legal space for small lodging didn't keep up. Businesses grew on unconverted farmland, which leaves owners open to demolition and visitors with uneven services.",
+          "claimIds": [
+            "hmp-evict-acad",
+            "hmp-resorts",
+            "hmp-homestays",
+            "hmp-tourists"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "environment": {
@@ -4232,6 +4846,35 @@
             "hampi-pca-2011"
           ],
           "kind": "sourced"
+        }
+      ],
+      "Evidence": [
+        {
+          "text": "Asianet Newsable (Aug 2026) reports that Karnataka's Upa Lokayukta opened a case after reportedly finding more than 250 unauthorised homestays across Hampi's core, buffer and peripheral zones, and sought explanations from more than 53 officials across several departments.",
+          "claimIds": [
+            "hmp-homestays"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "Unplanned building is spreading through a protected landscape. More than 250 unauthorised homestays were reportedly found across Hampi's heritage zones in 2026.",
+          "claimIds": [
+            "hmp-homestays"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Hampi's protected area has several overlapping zones, stretching across villages and farmland. Demand for rooms falls on that same land, and permission is needed from more than one authority.",
+          "claimIds": [
+            "hmp-zones",
+            "hmp-homestays",
+            "hmp-hc2026"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -4281,6 +4924,20 @@
           "text": "A 2016 anthropology paper says Hampi's villagers were 'farmers-turned-small entrepreneurs reliant on tourism' and that since 2011 authorities evicted residents and demolished homes and businesses, calling them illegal encroachers; Writ Petition 29843/2009 was the legal basis cited. A second paper by the same field site argues the bazaar was targeted because informal tourism trade confused official categories of what heritage should look like ('taxonomic panic'); that reading is the author's interpretation.",
           "claimIds": [
             "hmp-evict-acad"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "Asianet Newsable (Aug 2026) reports that Karnataka's Upa Lokayukta opened a case after reportedly finding more than 250 unauthorised homestays across Hampi's core, buffer and peripheral zones, and sought explanations from more than 53 officials across several departments.",
+          "claimIds": [
+            "hmp-homestays"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "LiveLaw (Oct 2026) reports that the Karnataka High Court quashed 24-hour demolition notices served on homestay operators at Sanapura and Hanumanahalli, after they undertook to stop commercial activity and to apply for permission to the revenue and heritage authorities.",
+          "claimIds": [
+            "hmp-hc2026"
           ],
           "kind": "sourced"
         }
@@ -4341,6 +4998,17 @@
             "hmp-resorts"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Enforcement comes in bursts. Buildings go up over years, then notices give owners hours to leave, as in 2011 and again in 2026. The 2026 inquiry asked why more than 53 officials had not acted earlier.",
+          "claimIds": [
+            "hmp-eviction",
+            "hmp-homestays",
+            "hmp-hc2026"
+          ],
+          "kind": "analysis"
         }
       ]
     }
@@ -4480,6 +5148,24 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "Santal villagers live inside and beside the campus but, in one educator's account, have been neighbours more than participants.",
+          "claimIds": [
+            "snt-santal"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The university was built among existing Santal villages. In one educator's account, the jobs open to villagers were mostly domestic work, security or occasional performance, so living nearby didn't become an equal share.",
+          "claimIds": [
+            "snt-santal"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "business": {
@@ -4514,6 +5200,13 @@
           "text": "The same Visva-Bharati history says Tagore sent his son Rathindranath, Santoshchandra Majumdar and Nagendranath Ganguli to America in 1906 to study agriculture and dairy; he bought Surul Kuthibari in 1912; rural reconstruction work began at Sriniketan, Surul, in 1922 under Leonard Elmhirst and others; the Institute of Rural Reconstruction was set up in 1923; Silpa Bhavana taught leather work, weaving, pottery and book-binding from 1922; the Siksha-Satra school for village boys began in 1924 (moved to Sriniketan 1927); Loka-Siksha Samsad (1936) and a village-teacher training centre (1937) followed. This is the institution's own account.",
           "claimIds": [
             "snt-vb-sriniketan"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "ETV Bharat (Nov 2026, in Bengali) reports that the Sonajhuri haat began around 2000 as a small Saturday market of students and Adivasi artisans, now runs six days a week, and is dominated by better-off cloth and jewellery traders from outside. Two government haats nearby say they lose trade to it. The tribunal case was still open.",
+          "claimIds": [
+            "snt-haat-2026"
           ],
           "kind": "sourced"
         }
@@ -4553,6 +5246,26 @@
             "snt-artisans"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "Local artisans depend on weekend visitors and, in a 2026 report, are losing space at the Sonajhuri haat to better-off outside traders.",
+          "claimIds": [
+            "snt-artisans",
+            "snt-haat-2026"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "A Saturday market for students and Adivasi makers grew into a six-day trade. As visitor spending rose, outside sellers with more capital could take the space.",
+          "claimIds": [
+            "snt-haat-2026",
+            "snt-artisans"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -4608,6 +5321,16 @@
             "snt-whc"
           ],
           "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Khoai is fragile laterite land that lost its forest cover and erodes into gullies. It also has weak legal definition, and the Supreme Court found that khoai character had not been established for one disputed plot.",
+          "claimIds": [
+            "snt-env",
+            "snt-sc"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -4702,6 +5425,13 @@
             "snt-env"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "ETV Bharat (Nov 2026, in Bengali) reports that the Sonajhuri haat began around 2000 as a small Saturday market of students and Adivasi artisans, now runs six days a week, and is dominated by better-off cloth and jewellery traders from outside. Two government haats nearby say they lose trade to it. The tribunal case was still open.",
+          "claimIds": [
+            "snt-haat-2026"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -4765,6 +5495,17 @@
             "snt-artisans"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Several bodies share one small area: the university, the municipality, the forest department and the courts. The heritage buffer is narrow, so disputes begin wherever one body's authority stops.",
+          "claimIds": [
+            "snt-buffer",
+            "snt-whc",
+            "snt-sonajhuri"
+          ],
+          "kind": "analysis"
         }
       ]
     }
@@ -4893,6 +5634,17 @@
           ],
           "kind": "sourced"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "A village of about 100 households receives around 300 visitors a day, and up to 500 in season. The title of cleanest village drew crowds sized for a destination to a place that is still a home.",
+          "claimIds": [
+            "maw-c2",
+            "maw-c4",
+            "maw-c6"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "business": {
@@ -4960,6 +5712,27 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "Tourism income is narrow. The village has seven homestays, while 96 are listed around it, and nearby villages have not become destinations themselves.",
+          "claimIds": [
+            "maw-c5",
+            "maw-c10"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The fame belongs to one village name. Visitors come for that name, so income gathers around parking, a few homestays and nearby listings, and does not spread to neighbours.",
+          "claimIds": [
+            "maw-c4",
+            "maw-c5",
+            "maw-c10"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "environment": {
@@ -5000,6 +5773,25 @@
             "maw-c10"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "The village is clean but its surroundings are not. Bottles and wrappers litter the approach roads.",
+          "claimIds": [
+            "maw-c10"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Cleaning is organised by the village council and stops at the village edge. Neighbouring areas have no organised waste management, and a Riwai resident says copying the model needs more collective effort than exists there.",
+          "claimIds": [
+            "maw-c7",
+            "maw-c10"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -5085,6 +5877,17 @@
             "maw-c10"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The village can set rules, fines and closing days, but it doesn't control how many vehicles arrive or what happens on the road leading to it.",
+          "claimIds": [
+            "maw-c6",
+            "maw-c7",
+            "maw-c10"
+          ],
+          "kind": "analysis"
         }
       ]
     }
@@ -5263,6 +6066,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "The river is taking land while the population has doubled. Most people who lost land became displaced within the region and now farm for half the produce, under terms the owner can end at any time.",
+          "claimIds": [
+            "maj-c3",
+            "maj-c12"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "business": {
@@ -5316,6 +6129,17 @@
             "maj-c12"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Majuli has no urban area, and farming is the main work of almost all households. When land goes, there is little other local work, so people migrate. Craft and boat making lose both material and makers.",
+          "claimIds": [
+            "maj-c5",
+            "maj-c11",
+            "maj-c12"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -5483,6 +6307,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Researchers link faster bank erosion to the 1950 earthquake, which raised the valley and shifted the Brahmaputra. On some stretches the soil is loose and doesn't hold together, so the banks give way.",
+          "claimIds": [
+            "maj-c13",
+            "maj-c9"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "governance": {
@@ -5546,6 +6380,26 @@
           ],
           "kind": "sourced"
         }
+      ],
+      "Problems": [
+        {
+          "text": "More than Rs 416 crore of protection works since 2004 have not ended erosion.",
+          "claimIds": [
+            "maj-c8",
+            "maj-c9"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Officials say repeated revetments failed on about 9 km because the soil is unstable, and that dredging added to the risk. The Board ordered fresh soil and river studies only after those attempts.",
+          "claimIds": [
+            "maj-c9",
+            "maj-c8"
+          ],
+          "kind": "sourced"
+        }
       ]
     }
   },
@@ -5606,6 +6460,13 @@
             "dho-c11"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "Land Conflict Watch says forest rights claims for 47 Banni villages were cleared in 2015, but the Maldharis did not receive titles, because the forest and revenue departments could not agree whether the undemarcated grassland is forest or revenue land.",
+          "claimIds": [
+            "dho-cfr"
+          ],
+          "kind": "sourced"
         }
       ],
       "Stakeholders": [
@@ -5664,6 +6525,27 @@
             "dho-c11"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "Maldhari herders depend on the Banni grassland but hold no individual ownership or legally sanctioned grazing rights over it.",
+          "claimIds": [
+            "dho-c11",
+            "dho-cfr"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Banni was declared reserve forest in 1955, but the land transfer was never completed. The herders' rights were left undefined between two departments.",
+          "claimIds": [
+            "dho-c11",
+            "dho-c5",
+            "dho-cfr"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -5763,6 +6645,25 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "Rann Utsav drew 10.41 lakh visitors in 2025-26, but the figures don't show how much of the stall income stayed with Dhordo's residents.",
+          "claimIds": [
+            "dho-c8"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The festival is centred on a seasonal tent city that runs only from November to March. Income depends on who gets a stall or a job there, and nobody publishes that split.",
+          "claimIds": [
+            "dho-c3",
+            "dho-c8"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "environment": {
@@ -5840,6 +6741,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Prosopis juliflora was planted in the 1960s to hold back salinity, then invaded and displaced native grasses. A researcher adds that common land is classed as wasteland, a label villagers dispute at the Fulay solar site.",
+          "claimIds": [
+            "dho-c6",
+            "dho-c10"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "governance": {
@@ -5875,6 +6786,13 @@
             "dho-c11"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "Land Conflict Watch says forest rights claims for 47 Banni villages were cleared in 2015, but the Maldharis did not receive titles, because the forest and revenue departments could not agree whether the undemarcated grassland is forest or revenue land.",
+          "claimIds": [
+            "dho-cfr"
+          ],
+          "kind": "sourced"
         }
       ],
       "Stakeholders": [
@@ -5894,6 +6812,26 @@
             "dho-c6",
             "dho-c5",
             "dho-c3"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "Control of the Banni grassland has been split between two departments since 1955, and community titles remain unsettled.",
+          "claimIds": [
+            "dho-c5",
+            "dho-cfr"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The forest and revenue departments could not agree whether the undemarcated grassland is forest or revenue land, so titles stayed unissued even after claims were cleared in 2015.",
+          "claimIds": [
+            "dho-cfr",
+            "dho-c5"
           ],
           "kind": "sourced"
         }
@@ -5946,6 +6884,13 @@
           "text": "The News Minute (Jan 2025): the 2003 project added biogas and lighting for waste management (first such panchayat in Kerala), trained women in coir and coconut-frond work, revived toddy tapping and fishing, and built homestays that employ women in food and housekeeping. A mangrove restoration is credited with more fish and lower salinity. Pokkali was restarted but fish farming on leased fields is more lucrative. M P Sivadathan says only about 15% of the model village project has been completed in 22 years and that dumping of waste harms the backwaters.",
           "claimIds": [
             "kum-c8"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "Question of Cities (Aug 2026) says homes in Kumbalangi flood twice daily, that coastal zone rules shut tidal-flood victims out of housing schemes and that compensation is inadequate. Kerala has declared tidal flooding a state-specific disaster, and women's groups in Kumbalangi are measuring and mapping the floods.",
+          "claimIds": [
+            "kum-tidal26"
           ],
           "kind": "sourced"
         }
@@ -6013,6 +6958,16 @@
             "kum-c9"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Residents blame a raised backwater bed after limits on sand removal, and silt from the 2018 floods. A local climate firm points to sea-level rise. The explanations may both hold, and the panchayat commissioned a study.",
+          "claimIds": [
+            "kum-c6",
+            "kum-c7"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -6105,6 +7060,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Farming fish on leased fields earns more than pokkali rice, and a 2022 order dropped the requirement to keep a rice season. In neighbouring Chellanam, farmers and experts say year-round prawns raise salinity and make rice harder to grow.",
+          "claimIds": [
+            "kum-c4",
+            "kum-c8"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "environment": {
@@ -6161,6 +7126,13 @@
             "kum-c10"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "Question of Cities (Aug 2026) says homes in Kumbalangi flood twice daily, that coastal zone rules shut tidal-flood victims out of housing schemes and that compensation is inadequate. Kerala has declared tidal flooding a state-specific disaster, and women's groups in Kumbalangi are measuring and mapping the floods.",
+          "claimIds": [
+            "kum-tidal26"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -6214,6 +7186,17 @@
             "kum-c9"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The village lies low beside a backwater that has been filling with silt. Water now enters at both daily high tides, and changes in farming have added to the salt in the soil.",
+          "claimIds": [
+            "kum-c6",
+            "kum-c7",
+            "kum-c4"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -6272,6 +7255,13 @@
             "kum-c10"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "Question of Cities (Aug 2026) says homes in Kumbalangi flood twice daily, that coastal zone rules shut tidal-flood victims out of housing schemes and that compensation is inadequate. Kerala has declared tidal flooding a state-specific disaster, and women's groups in Kumbalangi are measuring and mapping the floods.",
+          "claimIds": [
+            "kum-tidal26"
+          ],
+          "kind": "sourced"
         }
       ],
       "Interventions": [
@@ -6294,6 +7284,24 @@
             "kum-c9"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "Help for flooded homes falls short. Coastal zone rules shut tidal-flood victims out of housing schemes, and compensation is described as inadequate.",
+          "claimIds": [
+            "kum-tidal26"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Aid is built around single disasters and coastal building limits, while tidal flooding comes twice a day. The state has now recognised it as a disaster, but the housing rules still exclude many of those affected.",
+          "claimIds": [
+            "kum-tidal26"
+          ],
+          "kind": "analysis"
         }
       ]
     }
@@ -6424,6 +7432,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Before the 1970s farming relied on one rain-fed crop. As water failed, work failed too, and by the early 1980s about half the population had left. The hardship followed the loss of water.",
+          "claimIds": [
+            "hiw-c9",
+            "hiw-c2"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "business": {
@@ -6504,6 +7522,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "The village sits in a rain shadow with about 400 mm of rain in a good year. Farm and dairy income therefore depends on how the water is shared, which is why thirsty crops and irrigation borewells are barred.",
+          "claimIds": [
+            "hiw-c1",
+            "hiw-c9"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "environment": {
@@ -6568,6 +7596,13 @@
             "hiw-c9"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "The Better India (Oct 2026) reports that Maharashtra had an 18% monsoon deficit in 2026 and declared 265 of its 358 tehsils drought-affected. It describes Hiware Bazar's use of drought relief work for trenches and forest, a village plan for 1995 to 2000, and a gram sabha that advises farmers on crops from an annual water budget.",
+          "claimIds": [
+            "hiw-budget"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -6601,6 +7636,17 @@
             "hiw-c8"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Low rainfall is a given here, and land degradation in the 1970s made it worse because less water soaked in. Around the village, farmers still answer shortage by drilling deeper.",
+          "claimIds": [
+            "hiw-c1",
+            "hiw-c2",
+            "hiw-c4"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -6659,6 +7705,13 @@
             "hiw-c9"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "The Better India (Oct 2026) reports that Maharashtra had an 18% monsoon deficit in 2026 and declared 265 of its 358 tehsils drought-affected. It describes Hiware Bazar's use of drought relief work for trenches and forest, a village plan for 1995 to 2000, and a gram sabha that advises farmers on crops from an annual water budget.",
+          "claimIds": [
+            "hiw-budget"
+          ],
+          "kind": "sourced"
         }
       ],
       "Stakeholders": [
@@ -6706,6 +7759,26 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "The village's gains depend on strict shared rules, and on people continuing to accept them.",
+          "claimIds": [
+            "hiw-c9"
+          ],
+          "kind": "analysis"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The rules work because the gram sabha makes them and needs 66% of voters present. That strength is also a dependence: the change is closely tied to one long-serving leader and strong local agreement, which are hard to copy.",
+          "claimIds": [
+            "hiw-c9",
+            "hiw-c2",
+            "hiw-budget"
+          ],
+          "kind": "analysis"
+        }
       ]
     }
   },
@@ -6739,6 +7812,13 @@
             "pip-c9"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "Reuters (Dec 2026) reports that decades of marble mining have deepened water scarcity, because processing and cutting stone uses large amounts of water and lowers groundwater, while slurry clogs ponds. The district's top official says the mining area has shrunk from about 4,200 to 3,100 hectares. The tree planting is now largely funded by the marble industry.",
+          "claimIds": [
+            "pip-reuters"
+          ],
+          "kind": "sourced"
         }
       ],
       "Interventions": [
@@ -6764,6 +7844,25 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "Families marking a daughter's birth needed a public promise not to marry her before 18 and to keep her in school, which shows the pressure the custom works against.",
+          "claimIds": [
+            "pip-c3"
+          ],
+          "kind": "analysis"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The cost of raising and marrying a daughter falls on her family. The custom answers this directly with a shared deposit and a pledge on schooling and marriage age, which suggests money and social pressure were both at work.",
+          "claimIds": [
+            "pip-c3",
+            "pip-c10"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "business": {
@@ -6774,6 +7873,33 @@
             "pip-c9"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "Reuters (Dec 2026) reports that decades of marble mining have deepened water scarcity, because processing and cutting stone uses large amounts of water and lowers groundwater, while slurry clogs ponds. The district's top official says the mining area has shrunk from about 4,200 to 3,100 hectares. The tree planting is now largely funded by the marble industry.",
+          "claimIds": [
+            "pip-reuters"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "Local work leans on marble, and quarrying has recently slowed with widespread mine closures.",
+          "claimIds": [
+            "pip-c9",
+            "pip-reuters"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Marble replaced much of the older rural work. Companies bought village land, older occupations faded and people migrated, leaving local jobs tied to mines and public works.",
+          "claimIds": [
+            "pip-c9",
+            "pip-reuters"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -6839,6 +7965,13 @@
           "text": "For wider child-wellbeing context, MoSPI’s NFHS API reports that 31.78% of children under five in Rajasthan were stunted in NFHS-5 (2019-21), rural and urban combined. This is a state-level survey estimate, not a Piplantri measurement. It cannot show whether the village’s tree-and-deposit programme changed children’s nutrition.",
           "claimIds": [
             "piplantri-state-nfhs5"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "Reuters (Dec 2026) reports that decades of marble mining have deepened water scarcity, because processing and cutting stone uses large amounts of water and lowers groundwater, while slurry clogs ponds. The district's top official says the mining area has shrunk from about 4,200 to 3,100 hectares. The tree planting is now largely funded by the marble industry.",
+          "claimIds": [
+            "pip-reuters"
           ],
           "kind": "sourced"
         }
@@ -6920,6 +8053,16 @@
             "pip-c10"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Marble cutting and processing uses large amounts of water and lowers groundwater, and slurry clogs ponds. Mining had already stripped the hills by 2005.",
+          "claimIds": [
+            "pip-reuters",
+            "pip-c4"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -7063,6 +8206,17 @@
             "pip-c10"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The village can plant trees and build check dams, but it doesn't control the mines. The planting is now largely funded by the marble industry, which makes the village partly dependent on the activity that damages its land.",
+          "claimIds": [
+            "pip-reuters",
+            "pip-c8",
+            "pip-c4"
+          ],
+          "kind": "analysis"
         }
       ]
     }
@@ -7230,6 +8384,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Young Apatani leave for work, and women now do most of the farming. A wet-rice system that needs many hands is being kept up by fewer people.",
+          "claimIds": [
+            "zir-c7",
+            "zir-c9"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "business": {
@@ -7347,6 +8511,15 @@
             "zir-c9"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Locals say paddy earns little, and free rationed rice lowers the reason to grow it. Rentals, guesthouses and garages near the highway pay better on the same land.",
+          "claimIds": [
+            "zir-c6"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -7505,6 +8678,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Highway construction opened the fields to building, much of it without safe wastewater management. A researcher adds that road works and tree felling reduce the quantity and quality of water reaching the fields.",
+          "claimIds": [
+            "zir-c6",
+            "zir-c9"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "governance": {
@@ -7597,6 +8780,25 @@
             "zir-c9"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "Paddy land is being built over, often without safe wastewater management, while the Apatani apex council urges people to keep farming.",
+          "claimIds": [
+            "zir-c6"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Traditional councils guide land use by custom, while roads and new buildings follow other incentives. The apex council can urge people to keep paddy, but the reports describe no rule that stops conversion.",
+          "claimIds": [
+            "zir-c1",
+            "zir-c6"
+          ],
+          "kind": "analysis"
         }
       ]
     }
@@ -7744,6 +8946,24 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "Block-printing artisans in Sanganer face machine competition, high costs and underpaid labour, according to a 2025 paper's abstract.",
+          "claimIds": [
+            "jp-15"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The paper points to competition from machine printing, high costs and small production volumes. These are the abstract's findings for Sanganer, not a citywide survey.",
+          "claimIds": [
+            "jp-15"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "business": {
@@ -7778,6 +8998,13 @@
           "text": "UNESCO's account of criterion (iv) says Jaipur's plan earmarked sites for palaces, havelis and temples and designated neighbourhoods for particular castes and occupations, with the main markets, shops and temples built by the state to a uniform street facade.",
           "claimIds": [
             "jp-16"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "IANS (Feb 2026) quotes Jaipur exporter Rajiv Jain, a former chairman of the gem export council, saying that under the new India-US deal the tariff on gems fell to zero while jewellery still attracted 24%. He called the US the largest market for these exports and said the earlier tariffs were a major setback.",
+          "claimIds": [
+            "jp-tariff26"
           ],
           "kind": "sourced"
         }
@@ -7828,6 +9055,25 @@
             "jp-16"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "The gem trade is exposed to one market. US tariffs in 2025 halted orders and threatened thousands of livelihoods.",
+          "claimIds": [
+            "jp-10"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The US is the largest buyer of these exports, so one government's tariff could stop orders in Jaipur. The February 2026 deal eased gems but left jewellery at 24%, and the dependence remains.",
+          "claimIds": [
+            "jp-10",
+            "jp-tariff26"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -7932,6 +9178,16 @@
             "jp-16"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The district took out 2.25 litres of groundwater for each litre that went back in 2023, and nearly all irrigation relies on it. At Ramgarh, encroachment and obstructions in the catchment stopped water reaching the lake.",
+          "claimIds": [
+            "jp-6",
+            "jp-8"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -8067,6 +9323,26 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "UNESCO lists unauthorised construction, some of it affecting the city wall and bazaar facades, as an issue for the walled city.",
+          "claimIds": [
+            "jp-4"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The walled city is a protected site and also a working market, where owners want more space. New metro works and a merger of the two municipal bodies add changes that the same local offices must manage.",
+          "claimIds": [
+            "jp-4",
+            "jp-5",
+            "jp-11"
+          ],
+          "kind": "analysis"
+        }
       ]
     }
   },
@@ -8180,6 +9456,17 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Many workers are migrants from other states, often on contract or daily wages, for powerloom and diamond work. When work stops, as in 2020 and 2024, there is little to fall back on.",
+          "claimIds": [
+            "su-2",
+            "su-8",
+            "su-6"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "business": {
@@ -8276,6 +9563,24 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "Diamond workers lost jobs and pay in the downturn reported in 2024, in a trade that supports more than 10 lakh livelihoods.",
+          "claimIds": [
+            "su-6"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The Hindu links the diamond slowdown to a global recession. Surat cuts and polishes for buyers abroad, so weak demand elsewhere quickly becomes lost work here.",
+          "claimIds": [
+            "su-6"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "environment": {
@@ -8328,8 +9633,7 @@
           "text": "A World Bank pre-appraisal document proposed flood-resilience work along the Tapi and stronger municipal capacity, with Surat Municipal Corporation and the Tapi River Front Development Corporation named as implementing agencies. This describes the proposal at that stage, not a confirmed present-day construction or completion status. ReliefWeb describes an end-to-end early warning system for Ukai and local floods; that account does not establish how the system performs today.",
           "claimIds": [
             "su-5",
-            "su-9",
-            "surat-metro-oct3"
+            "su-9"
           ],
           "kind": "sourced"
         }
@@ -8358,6 +9662,15 @@
             "su-9"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "A project summary says growing water demand and floodplain building after 1970 reduced river flow and pushed dam managers to store as much monsoon water as possible. Embankments, bridges and landfills then made urban flooding worse.",
+          "claimIds": [
+            "su-9"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -8409,9 +9722,9 @@
           "kind": "sourced"
         },
         {
-          "text": "Divya Bhaskar reported on 3 October 2026 that inauguration of the Dream City-Althan elevated Surat Metro route was expected around Diwali-November. It did not report the route as open. This is a dated press expectation, not an official opening confirmation.",
+          "text": "Loktej (1 Dec 2026) reports that passenger service on the 8.5 km Dream City to Althan Tenament metro section is now expected in March 2027, after a mandatory safety inspection. An October report had expected it around Diwali.",
           "claimIds": [
-            "surat-metro-oct3"
+            "su-metro-dec"
           ],
           "kind": "sourced"
         }
@@ -8442,17 +9755,24 @@
           "text": "A World Bank pre-appraisal document proposed flood-resilience work along the Tapi and stronger municipal capacity, with Surat Municipal Corporation and the Tapi River Front Development Corporation named as implementing agencies. This describes the proposal at that stage, not a confirmed present-day construction or completion status. ReliefWeb describes an end-to-end early warning system for Ukai and local floods; that account does not establish how the system performs today.",
           "claimIds": [
             "su-5",
-            "su-9",
-            "surat-metro-oct3"
+            "su-9"
           ],
           "kind": "sourced"
         },
         {
-          "text": "Divya Bhaskar reported on 3 October 2026 that inauguration of the Dream City-Althan elevated Surat Metro route was expected around Diwali-November. It did not report the route as open. This is a dated press expectation, not an official opening confirmation.",
+          "text": "Loktej (1 Dec 2026) reports that passenger service on the 8.5 km Dream City to Althan Tenament metro section is now expected in March 2027, after a mandatory safety inspection. An October report had expected it around Diwali.",
           "claimIds": [
-            "su-5",
-            "su-9",
-            "surat-metro-oct3"
+            "su-metro-dec"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "SANDRP, an advocacy network, argues that Ukai dam released water too late in 2006 and then too much at high tide. The dam has to serve both storage and flood safety, and those aims conflict in the monsoon.",
+          "claimIds": [
+            "su-1",
+            "su-9"
           ],
           "kind": "sourced"
         }
@@ -8516,6 +9836,13 @@
             "indore-pca-2011"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "ETV Bharat (Oct 2026) reports that a judicial commission found delays of up to 859 days in tenders for replacing old water and sewer pipes contributed to deaths from contaminated drinking water in Bhagirathpura. It blamed red tape and administrative laxity in the municipal corporation and said timely replacement could have prevented the incident.",
+          "claimIds": [
+            "in-panel"
+          ],
+          "kind": "sourced"
         }
       ],
       "Stakeholders": [
@@ -8551,6 +9878,26 @@
             "in-6"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "People died after drinking contaminated tap water in Bhagirathpura, in a city that has repeatedly been named India's cleanest.",
+          "claimIds": [
+            "in-panel",
+            "in-1"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Water runs through old tubewell-era pipes. When supply is switched off, pressure drops and sewage can be drawn in through ageing joints. A judicial commission found late replacement contributed to the deaths.",
+          "claimIds": [
+            "in-5",
+            "in-panel"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -8624,6 +9971,25 @@
             "in-6"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "The water system costs about Rs 400 crore a year to run and recovers about Rs 80 crore, leaving little to pay for renewal.",
+          "claimIds": [
+            "in-5"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Water is pumped from the Narmada at high cost, and most of that cost is not recovered from users. A system that loses money each year tends to delay repairs until they are urgent.",
+          "claimIds": [
+            "in-4",
+            "in-5"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -8709,6 +10075,13 @@
           "text": "Centre for Science and Environment's Indore portrait (about 2009-10) says Indore's three major streams, the Khan and Saraswati rivers and the Piliyakhal Nullah, carry the city's wastewater north to the municipal border, that the Malwa region received under half its average rainfall in 2008, and that Indore declared a water emergency in 2009 and turned to Narmada pipelines for supply.",
           "claimIds": [
             "in-14"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "ETV Bharat (Oct 2026) reports that a judicial commission found delays of up to 859 days in tenders for replacing old water and sewer pipes contributed to deaths from contaminated drinking water in Bhagirathpura. It blamed red tape and administrative laxity in the municipal corporation and said timely replacement could have prevented the incident.",
+          "claimIds": [
+            "in-panel"
           ],
           "kind": "sourced"
         }
@@ -8806,6 +10179,17 @@
             "in-6"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The city outgrew its local water. It declared an emergency, turned to a distant river, and let its own streams carry wastewater. Clean streets are measured every year, but buried pipes are harder to see.",
+          "claimIds": [
+            "in-10",
+            "in-14",
+            "in-1"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -8909,6 +10293,13 @@
             "indore-pca-2011"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "ETV Bharat (Oct 2026) reports that a judicial commission found delays of up to 859 days in tenders for replacing old water and sewer pipes contributed to deaths from contaminated drinking water in Bhagirathpura. It blamed red tape and administrative laxity in the municipal corporation and said timely replacement could have prevented the incident.",
+          "claimIds": [
+            "in-panel"
+          ],
+          "kind": "sourced"
         }
       ],
       "Stakeholders": [
@@ -8946,6 +10337,24 @@
             "in-6"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "Old water and sewer pipes were not replaced in time, and a judicial commission found that this contributed to deaths.",
+          "claimIds": [
+            "in-panel"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The commission blamed red tape and administrative laxity. One pipeline process took 859 days from tender to completion.",
+          "claimIds": [
+            "in-panel"
+          ],
+          "kind": "sourced"
         }
       ]
     }
@@ -9101,6 +10510,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Many homes stand between the sea and a shrinking backwater. Vembanad holds far less floodwater than it did in 1990, and nearly 5,000 families in Chellanam live on an unprotected coastline.",
+          "claimIds": [
+            "ko-1",
+            "ko-5"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "business": {
@@ -9174,6 +10593,24 @@
             "ko-1"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "Fort Kochi's lift-net fishing is in decline. Catches are dwindling, middlemen take much of the value and young people are leaving.",
+          "claimIds": [
+            "ko-12"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "PARI attributes the decline to dwindling stock from trawling and pollution, and to middlemen who take much of the value. Repairs were also delayed, and some owners borrowed at high interest to begin them.",
+          "claimIds": [
+            "ko-12"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -9312,6 +10749,16 @@
             "ko-3",
             "ko-12",
             "kochi-watermetro-oct4"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Nearly 550 sq km of the Vembanad estuary and its floodplain has been converted to other uses. With a smaller lake and less storage, high water has fewer places to go.",
+          "claimIds": [
+            "ko-2",
+            "ko-1"
           ],
           "kind": "sourced"
         }
@@ -9477,6 +10924,26 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "Public works on the water run late. Chellanam's second seawall phase was inaugurated before its contract was signed, and the Water Metro has 20 of 78 planned boats.",
+          "claimIds": [
+            "ko-5",
+            "kochi-watermetro-oct4"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The seawall waited on technical sanction and a signed contract, then on election rules. The Water Metro reports delays in boat delivery and construction. In both, announcements ran ahead of approvals.",
+          "claimIds": [
+            "ko-5",
+            "kochi-watermetro-oct4"
+          ],
+          "kind": "sourced"
+        }
       ]
     }
   },
@@ -9599,6 +11066,27 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "Handloom weavers are losing work, and boatmen lose income for about three months each year when the ghats are under water.",
+          "claimIds": [
+            "va-9",
+            "va-6"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Weavers say the market is flooded with powerloom saris, which pushes handloom families to other work or cities. Boatmen stop each year because the river covers the ghats and boating is banned.",
+          "claimIds": [
+            "va-5",
+            "va-9",
+            "va-6"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "business": {
@@ -9657,6 +11145,17 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Visits reached about 8.5 crore in 2023, but tourism growth and craft incomes are separate. Sellers near the temple corridor report better earnings, while handloom artisans are about 5% of the textile trade.",
+          "claimIds": [
+            "va-1",
+            "va-13",
+            "va-5"
+          ],
+          "kind": "analysis"
+        }
       ]
     },
     "environment": {
@@ -9703,6 +11202,16 @@
             "va-6"
           ],
           "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "In 2017 the city produced about 300 MLD of sewage and could treat 101 MLD. New plants came late, and the Ramna plant was overburdened when first tested, so capacity has been chasing growth.",
+          "claimIds": [
+            "va-4",
+            "va-10"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -9784,6 +11293,13 @@
             "varanasi-pca-2011"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "Asianet Newsable (30 Dec 2026) reports that the 3.85 km ropeway is about 98% built and not yet open. Its project director says it was planned to ease the city's persistent traffic congestion.",
+          "claimIds": [
+            "va-ropeway-dec"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -9818,6 +11334,15 @@
             "va-10"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The Ramna plant was designed for about 40 MLD but met 60 MLD in its 2021 test, after its target slipped from 2018, according to SANDRP. The load was underestimated and the work ran late.",
+          "claimIds": [
+            "va-10"
+          ],
+          "kind": "sourced"
         }
       ]
     }
@@ -9948,6 +11473,16 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "Most young homeless people surveyed in 2017 had come for wage work from calamity-affected districts. Distress elsewhere in Odisha brings people to a city whose first plan was for only 40,000.",
+          "claimIds": [
+            "bh-12",
+            "bh-9"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "business": {
@@ -10005,6 +11540,24 @@
             "bh-5"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Problems": [
+        {
+          "text": "Street vendors lack secure places to trade. About 28,000 were registered in 2023, but only 1,500 kiosks had been allotted.",
+          "claimIds": [
+            "bh-11"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Vending zones were created after vendors protested, not planned from the start. Allotment has stayed far below the number registered, so most vendors trade without security.",
+          "claimIds": [
+            "bh-11"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -10078,6 +11631,16 @@
             "bh-5"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Cyclone Fani destroyed over a million trees in one day, while the announced replanting was 27,750 saplings. Losses on that scale can't be made good quickly, and young trees take years to give the same cover.",
+          "claimIds": [
+            "bh-1",
+            "bh-7"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -10245,6 +11808,17 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Root Causes": [
+        {
+          "text": "The city was planned in 1948 for 40,000 people, and it had more than 8.4 lakh by 2011. Later plans changed approach, and big decisions still reverse, as with the metro in 2026.",
+          "claimIds": [
+            "bh-9",
+            "bhubaneswar-pca-2011",
+            "bh-3"
+          ],
+          "kind": "analysis"
+        }
       ]
     }
   },
@@ -10311,6 +11885,13 @@
           "text": "Census 2011 Primary Census Abstract counted 569,578 people in 124,059 households for Dehradun (M.Corp); municipal corporation excl. outgrowths (cantonment separate). This is an actual 2011 count, not a current estimate.",
           "claimIds": [
             "dehradun-pca-2011"
+          ],
+          "kind": "sourced"
+        },
+        {
+          "text": "The Wire (Dec 2025) says planned elevated roads along the Rispana and Bindal would, by the government's own estimate, need at least 2,600 homes demolished and 3,400 trees felled. It says construction, encroachment and dumping over decades have already badly damaged both rivers.",
+          "claimIds": [
+            "de-elevated"
           ],
           "kind": "sourced"
         }
@@ -10383,6 +11964,17 @@
             "de-12"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "People settled on the riverbed over many years, on land that partly belongs to a public agency. Courts and road plans now need that ground, while notices give families only days to move.",
+          "claimIds": [
+            "de-2",
+            "de-3",
+            "de-elevated"
+          ],
+          "kind": "analysis"
         }
       ]
     },
@@ -10500,6 +12092,26 @@
           ],
           "kind": "proposal"
         }
+      ],
+      "Problems": [
+        {
+          "text": "The valley has lost a well-known crop. Basmati is no longer grown in Majra and other parts of the Doon.",
+          "claimIds": [
+            "de-7",
+            "de-10"
+          ],
+          "kind": "sourced"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Urbanisation took over the basmati fields. Local experts say selling land became easier income than farming after statehood in 2000.",
+          "claimIds": [
+            "de-7",
+            "de-10"
+          ],
+          "kind": "sourced"
+        }
       ]
     },
     "environment": {
@@ -10563,6 +12175,13 @@
             "de-10"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "The Wire (Dec 2025) says planned elevated roads along the Rispana and Bindal would, by the government's own estimate, need at least 2,600 homes demolished and 3,400 trees felled. It says construction, encroachment and dumping over decades have already badly damaged both rivers.",
+          "claimIds": [
+            "de-elevated"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -10620,6 +12239,16 @@
             "de-12"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "Decades of construction, encroachment and dumping have damaged both rivers. A local non-profit also cites raw sewage and heavy metals in the Bindal.",
+          "claimIds": [
+            "de-elevated",
+            "de-8"
+          ],
+          "kind": "sourced"
         }
       ]
     },
@@ -10708,6 +12337,13 @@
             "dehradun-pca-2011"
           ],
           "kind": "sourced"
+        },
+        {
+          "text": "The Wire (Dec 2025) says planned elevated roads along the Rispana and Bindal would, by the government's own estimate, need at least 2,600 homes demolished and 3,400 trees felled. It says construction, encroachment and dumping over decades have already badly damaged both rivers.",
+          "claimIds": [
+            "de-elevated"
+          ],
+          "kind": "sourced"
         }
       ],
       "Problems": [
@@ -10789,6 +12425,16 @@
             "de-12"
           ],
           "kind": "proposal"
+        }
+      ],
+      "Root Causes": [
+        {
+          "text": "The city has grown without a settled master plan. The High Court scrapped the 2005 to 2025 plan in 2018 and the Supreme Court paused that order, leaving weak ground for deciding where building should stop.",
+          "claimIds": [
+            "de-10",
+            "de-2"
+          ],
+          "kind": "analysis"
         }
       ]
     }

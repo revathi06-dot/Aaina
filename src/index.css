@@ -252,9 +252,9 @@ body {
 .world-jaipur .world-nav {max-width:650px;line-height:1.8;}
 .world-jaipur .world-reading details {background:#f6e6d5;border:0;border-radius:0;}
 .world-jaipur .world-reading article {background:#f6e6d5;border:0;border-radius:0;}
-.world-mumbai {background:#152f40!important;color:#f5ead7!important;}
-.world-mumbai .world-header {background:#152f40!important;border-color:#7193a0!important;}
-.world-mumbai .world-header button,.world-mumbai .world-tools button,.world-mumbai .world-tools span,.world-mumbai .world-nav a {color:#f5ead7!important;}
+.world-mumbai {background:#e6eef0!important;color:#22343d!important;}
+.world-mumbai .world-header {background:#e6eef0!important;border-color:#9ab1b9!important;}
+.world-mumbai .world-header button,.world-mumbai .world-tools button,.world-mumbai .world-tools span,.world-mumbai .world-nav a {color:#22343d!important;}
 .world-mumbai .world-content {max-width:1280px;}
 .identity-mumbai {display:grid;grid-template-columns:1fr 1fr;gap:25px 60px;}
 .identity-mumbai .identity-title {display:contents;}
@@ -265,14 +265,14 @@ body {
 .identity-mumbai .identity-image {grid-column:1/-1;height:390px;margin-top:15px;}
 .identity-mumbai .identity-credit {margin-top:20px;}
 .world-mumbai .place-background-lines {display:none;}
-.world-mumbai .world-reading {border-color:#7193a0!important;max-width:100%;padding:38px 0;background:none!important;}
+.world-mumbai .world-reading {border-color:#9ab1b9!important;max-width:100%;padding:38px 0;background:none!important;}
 .world-mumbai .world-reading>div>div {display:grid;grid-template-columns:1fr 1.4fr;gap:0 45px;}
 .world-mumbai .world-reading h2 {grid-column:1;font-size:38px;}
 .world-mumbai .world-reading p,.world-mumbai .world-reading details,.world-mumbai .world-reading>div>div>div,.world-mumbai .world-reading>div>div>button {grid-column:2;}
 .world-mumbai .world-reading>div>div>p:first-of-type {grid-row:1;}
-.world-mumbai .world-reading>div>span,.world-mumbai .world-sources a {color:#d9b970!important;}
-.world-mumbai .world-reading details,.world-mumbai .world-reading article {background:#f5ead7;color:#273844;border:0;border-radius:0;}
-.world-mumbai .world-sources {border-color:#7193a0;}
+.world-mumbai .world-reading>div>span,.world-mumbai .world-sources a {color:#8c2d19!important;}
+.world-mumbai .world-reading details,.world-mumbai .world-reading article {background:#f7fafa;color:#22343d;border:0;border-radius:0;}
+.world-mumbai .world-sources {border-color:#9ab1b9;}
 .world-bengaluru {background:#e4e9d4!important;color:#273c31!important;}
 .world-bengaluru .world-header {background:#e4e9d4!important;border-color:#8e9e7e!important;}
 .world-bengaluru .world-content {max-width:1200px;}
@@ -299,10 +299,10 @@ body {
  .world-mumbai .world-reading>div>div {display:block;}
  .world-mumbai .world-reading h2,.world-jaipur .world-reading h2,.world-bengaluru .world-reading h2 {font-size:29px;}
 }
-.world-mumbai .internal-wordmark {background:#f5ead7;padding:8px 15px;}
-.world-mumbai .world-tools,.world-mumbai .world-nav {background:transparent!important;border:0!important;border-top:1px solid #7193a0!important;border-bottom:1px solid #7193a0!important;}
+.world-mumbai .internal-wordmark {background:transparent;}
+.world-mumbai .world-tools,.world-mumbai .world-nav {background:transparent!important;border:0!important;border-top:1px solid #9ab1b9!important;border-bottom:1px solid #9ab1b9!important;}
 .world-mumbai .world-reading {border-left:0!important;border-right:0!important;border-bottom:0!important;}
-.world-mumbai .world-reading h2 {color:#f5ead7!important;}
+.world-mumbai .world-reading h2 {color:#22343d!important;}
 .world-jaipur .world-tools,.world-jaipur .world-nav,.world-bengaluru .world-tools,.world-bengaluru .world-nav {background:transparent!important;border:0!important;border-top:1px solid currentColor!important;border-bottom:1px solid currentColor!important;}
 .world-jaipur .world-reading,.world-bengaluru .world-reading {border-left:0!important;border-right:0!important;border-bottom:0!important;}
 .world-jaipur .world-reading,.world-bengaluru .world-reading,.world-mumbai .world-reading {box-shadow:none!important;}
@@ -350,7 +350,7 @@ body {
 .identity-hampi .identity-title {max-width:820px;}
 .identity-hampi .identity-image {height:480px!important;}
 .world-hampi .world-reading {margin-right:12%;}
-.world-shantiniketan {background:#d3ab8e!important;color:#4c322a!important;}
+.world-shantiniketan {background:#edd9c8!important;color:#4c322a!important;}
 .identity-shantiniketan .identity-image {order:-1;height:360px!important;transform:rotate(-2deg);border:10px solid #ecd9c2;}
 .identity-shantiniketan h1 {font-size:62px!important;}
 .world-shantiniketan .world-reading:nth-of-type(odd) {margin-left:16%;}
@@ -428,3 +428,21 @@ body {
 #places-editorial-grid button[aria-pressed="false"] {background:#faf8f5;color:#554c3f;border:1px solid #e8dfc8;}
 #places-editorial-grid button[aria-pressed="true"] {background:#753e46;color:#fffaf0;border:1px solid #753e46;}
 #places-editorial-grid button[aria-pressed="true"] span {color:inherit;}
+/* Live government readings on each place page. */
+.live-panel {background:#fffaf0;color:#343b32;border:1px solid #c5b899;padding:24px 28px;margin:0 0 32px;}
+.live-panel h2 {font-size:26px;margin-bottom:14px;}
+.live-panel h3 {font-size:17px;margin-bottom:6px;}
+.live-panel p,.live-panel li {font-size:15px;line-height:1.65;}
+.live-panel li {margin-bottom:6px;}
+.live-panel a {display:inline-block;margin-top:8px;font-size:13px;color:#8c2d19;text-decoration:underline;}
+.live-panel .live-value {font-size:34px;line-height:1.3;}
+.live-panel .live-value span {font-size:18px;}
+.live-grid {display:grid;grid-template-columns:1fr 1fr;gap:24px 40px;}
+.live-weeks {margin-top:18px;padding-top:14px;border-top:1px solid #d9ccb0;}
+@media(max-width:640px) {.live-panel {padding:20px 18px;}.live-grid {grid-template-columns:1fr;}}
+/* The dimension controls sit on a dark page in these two places. */
+.world-kochi .dimension-tabs,.world-majuli .dimension-tabs {background:#fffaf0;border-radius:8px 8px 0 0;}
+.world-kochi .dimension-hint,.world-majuli .dimension-hint,.world-kochi .dimension-steps,.world-majuli .dimension-steps {color:var(--world-ink);}
+.world-kochi .dimension-hint,.world-majuli .dimension-hint,.world-kochi [role=tabpanel]>h2,.world-majuli [role=tabpanel]>h2 {color:var(--world-ink);}
+.place-world:not(.world-kochi):not(.world-majuli) .dimension-hint,.place-world:not(.world-kochi):not(.world-majuli) .world-tools span {color:#2f332c;}
+.place-world .world-reading article {padding:14px 18px 18px;}

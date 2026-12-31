@@ -206,6 +206,20 @@
         "locator": "sum of 2 parts; Census unit codes 27/518/99999/802794, 27/519/99999/802794",
         "checkedAt": "2026-10-06",
         "decision": "retain"
+      },
+      {
+        "id": "mum-rail-causes",
+        "text": "Mumbai Live (Jan 2026) reports that 1,063 people died crossing suburban railway tracks in 2025, about half of all recorded deaths, and 525 died after falling from moving trains, which it links to overcrowding. Experts suggested automatic doors on non-air-conditioned trains.",
+        "boundary": "Mumbai suburban railway, GRP data as reported",
+        "period": "calendar 2025",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "mum-rail-causes-src"
+        ],
+        "locator": "Paragraphs on track crossing and overcrowding",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -363,6 +377,19 @@
         "checkedAt": "2026-10-06",
         "claimsSupported": [
           "mumbai-pca-2011"
+        ]
+      },
+      {
+        "id": "mum-rail-causes-src",
+        "title": "Train Fatality Falls 7% in 2025, Track Crossing and Overcrowding Main Reasons For Death",
+        "url": "https://www.mumbailive.com/en/civic/mumbai-local-train-fatality-falls-7-in-2025-track-crossing-and-overcrowding-main-reasons-for-death-91328",
+        "publisher": "Mumbai Live",
+        "publishedAt": "2026-01-05",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "mum-rail-causes"
         ]
       }
     ],
@@ -1051,6 +1078,20 @@
         "locator": "sum of 9 district totals; Census unit codes 07/090/00000/000000, 07/091/00000/000000, 07/092/00000/000000, 07/093/00000/000000, 07/094/00000/000000, 07/095/00000/000000, 07/096/00000/000000, 07/097/00000/000000, 07/098/00000/000000",
         "checkedAt": "2026-10-06",
         "decision": "retain"
+      },
+      {
+        "id": "del-insitu",
+        "text": "The Tribune (1 Dec 2026) reports that Delhi's new sewage treatment plants are expected to take another two to two-and-a-half years to become operational. Until then the government has begun treating sewage inside drains, starting with a Rs 5.31 crore trial on the Defence Colony drain, with payment tied to water quality.",
+        "boundary": "Defence Colony drain, Delhi",
+        "period": "trial from 15 Nov 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "del-insitu-src"
+        ],
+        "locator": "Opening paragraphs",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -1316,6 +1357,19 @@
         "checkedAt": "2026-10-06",
         "claimsSupported": [
           "delhi-pca-2011"
+        ]
+      },
+      {
+        "id": "del-insitu-src",
+        "title": "Delhi Government begins sewage treatment to clean Yamuna",
+        "url": "https://www.tribuneindia.com/news/delhi/delhi-government-begins-sewage-treatment-to-clean-yamuna",
+        "publisher": "The Tribune",
+        "publishedAt": "2026-12-01",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "del-insitu"
         ]
       }
     ],
@@ -1972,6 +2026,20 @@
         "locator": "single Census row; Census unit codes 33/603/99999/803339",
         "checkedAt": "2026-10-06",
         "decision": "retain"
+      },
+      {
+        "id": "chn-zoi",
+        "text": "Citizen Matters (Oct 2026) reports that the state wetlands authority told the Madras High Court on 9 October that the marsh's interim zone of influence is 36 survey numbers covering 128.19 hectares, against a 2025 tribunal order stopping approvals within one kilometre. It says a 306 sq km basin drains into the marsh and that the water has only one way out, a small gap called Okkiyam Madavu.",
+        "boundary": "Land around Pallikaranai Marsh, Chennai",
+        "period": "October 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "chn-zoi-src"
+        ],
+        "locator": "Opening section and \"How the marsh works\"",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -2146,6 +2214,19 @@
         "checkedAt": "2026-10-06",
         "claimsSupported": [
           "chennai-pca-2011"
+        ]
+      },
+      {
+        "id": "chn-zoi-src",
+        "title": "Pallikaranai Marsh's Zone of Influence: Threat or shield for South Chennai?",
+        "url": "https://citizenmatters.in/pallikaranai-marshs-zone-of-influence-threat-or-shield-for-south-chennai/",
+        "publisher": "Citizen Matters",
+        "publishedAt": "2026-10-29",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "chn-zoi"
         ]
       }
     ],
@@ -2395,6 +2476,20 @@
         "locator": "single Census row; Census unit codes 28/536/00000/000000",
         "checkedAt": "2026-10-06",
         "decision": "retain"
+      },
+      {
+        "id": "hyd-dpr",
+        "text": "In March 2026 the campaign group Musi Jan Andolan asked for the full project report, not only phase 1, to be published in English, Telugu and Urdu with river boundary and buffer maps and 60 days for objections. It wants industrial pollution controlled without evictions. It says the Deputy Chief Minister promised dialogue and no forcible displacement. This is the campaign's account.",
+        "boundary": "Musi riverfront project, phase 1",
+        "period": "March 2026",
+        "kind": "local_account",
+        "confidence": "medium",
+        "sourceIds": [
+          "hyd-dpr-src"
+        ],
+        "locator": "Statement of the Musi Jan Andolan",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -2528,6 +2623,19 @@
         "checkedAt": "2026-10-06",
         "claimsSupported": [
           "hyderabad-pca-2011"
+        ]
+      },
+      {
+        "id": "hyd-dpr-src",
+        "title": "Musi Jan Andolan Seeks Halt to Musi Riverfront Plan",
+        "url": "https://countercurrents.org/2026/03/musi-jan-andolan-seeks-halt-to-musi-riverfront-plan-calls-for-ecological-rejuvenation-without-evictions/",
+        "publisher": "Countercurrents",
+        "publishedAt": "2026-03-14",
+        "type": "local_account",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "hyd-dpr"
         ]
       }
     ],
@@ -2859,6 +2967,20 @@
         "locator": "single Census row; Census unit codes 33/623/05841/803754",
         "checkedAt": "2026-10-06",
         "decision": "retain"
+      },
+      {
+        "id": "mdu-civic",
+        "text": "Asianet Newsable (Mar 2026) reports that residents listed inadequate underground drainage, poor roads and weak waste management as long-pending problems. Untreated sewage from stormwater drains flows into the Vaigai at several points, including Azhwarpuram and Anna Nagar, and residents say controls on dumping are not consistently enforced.",
+        "boundary": "Vaigai within Madurai city limits",
+        "period": "March 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "mdu-civic-src"
+        ],
+        "locator": "Section \"Vaigai River Pollution Crisis\"",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -3055,6 +3177,19 @@
         "checkedAt": "2026-10-06",
         "claimsSupported": [
           "madurai-pca-2011"
+        ]
+      },
+      {
+        "id": "mdu-civic-src",
+        "title": "Madurai: Unresolved civic issues dominate ahead of Assembly polls",
+        "url": "https://newsable.asianetnews.com/india/madurai-unresolved-civic-issues-dominate-ahead-of-assembly-polls-articleshow-ofqgedz",
+        "publisher": "Asianet Newsable",
+        "publishedAt": "2026-03-29",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "mdu-civic"
         ]
       }
     ],
@@ -3396,6 +3531,20 @@
         "locator": "single Census row; Census unit codes 01/003/00010/800047",
         "checkedAt": "2026-10-06",
         "decision": "retain"
+      },
+      {
+        "id": "leh-talks",
+        "text": "Matrix News (24 Dec 2026) reports that talks between Ladakh's groups and the Centre stalled in October 2026 after the Leh Apex Body and Kargil Democratic Alliance rejected a Home Ministry draft as a departure from earlier promises. Talks are unlikely to resume until the High Powered Committee is reconstituted to include chief executive councillors from eight hill councils.",
+        "boundary": "Union Territory of Ladakh",
+        "period": "October to December 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "leh-talks-src"
+        ],
+        "locator": "Overview and key facts",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -3644,6 +3793,19 @@
         "checkedAt": "2026-10-06",
         "claimsSupported": [
           "leh-pca-2011"
+        ]
+      },
+      {
+        "id": "leh-talks-src",
+        "title": "Ladakh-Centre talks await reconstitution of committee",
+        "url": "https://web.matrixnews.in/news/ces7kyot5ral6/ladakh-centre-talks-await-reconstitution-of-committee",
+        "publisher": "Matrix News",
+        "publishedAt": "2026-12-24",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "leh-talks"
         ]
       }
     ],
@@ -3941,6 +4103,34 @@
         "locator": "single Census row; Census unit codes 11/244/01553/801421",
         "checkedAt": "2026-10-06",
         "decision": "retain"
+      },
+      {
+        "id": "gtk-phed",
+        "text": "The Sikkim Chronicle (Feb 2026) reports a public notice in which the water department linked the shortage to a winter with no significant rain between November 2025 and February 2026, made worse by climate change. A project funded by the Asian Development Bank to bring water from Bhusuk Khola was described as at an advanced stage.",
+        "boundary": "Sikkim, including Gangtok supply zones",
+        "period": "February 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "gtk-phed-src"
+        ],
+        "locator": "Report of the PHED public notice",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
+      },
+      {
+        "id": "gtk-lingding",
+        "text": "ANI (17 Sept 2026) reports that a landslide after heavy rain at Lingding, Tadong, damaged a house, cut the road for several hours and broke three major water pipelines.",
+        "boundary": "Lingding, Tadong, Gangtok",
+        "period": "17 September 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "gtk-lingding-src"
+        ],
+        "locator": "Opening paragraphs",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -4111,6 +4301,32 @@
         "checkedAt": "2026-10-06",
         "claimsSupported": [
           "gangtok-pca-2011"
+        ]
+      },
+      {
+        "id": "gtk-phed-src",
+        "title": "Gangtok Faces Water Shortage Amid 50% Drop in Source Discharge",
+        "url": "https://www.thesikkimchronicle.com/gangtok-faces-water-shortage-amid-50-drop-in-source-discharge/",
+        "publisher": "The Sikkim Chronicle",
+        "publishedAt": "2026-02-11",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "gtk-phed"
+        ]
+      },
+      {
+        "id": "gtk-lingding-src",
+        "title": "Landslide in Gangtok damages house, disrupts roads and water supply",
+        "url": "https://thenewsmill.com/2026/09/landslide-in-gangtok-damages-house-disrupts-roads-and-water-supply/",
+        "publisher": "The News Mill (ANI)",
+        "publishedAt": "2026-09-17",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "gtk-lingding"
         ]
       }
     ],
@@ -4412,6 +4628,34 @@
         "locator": "single Census row; Census unit codes 29/565/05498/604731",
         "checkedAt": "2026-10-06",
         "decision": "retain"
+      },
+      {
+        "id": "hmp-homestays",
+        "text": "Asianet Newsable (Aug 2026) reports that Karnataka's Upa Lokayukta opened a case after reportedly finding more than 250 unauthorised homestays across Hampi's core, buffer and peripheral zones, and sought explanations from more than 53 officials across several departments.",
+        "boundary": "Hampi World Heritage Area: core, buffer and peripheral zones",
+        "period": "August 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "hmp-homestays-src"
+        ],
+        "locator": "Opening paragraphs",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
+      },
+      {
+        "id": "hmp-hc2026",
+        "text": "LiveLaw (Oct 2026) reports that the Karnataka High Court quashed 24-hour demolition notices served on homestay operators at Sanapura and Hanumanahalli, after they undertook to stop commercial activity and to apply for permission to the revenue and heritage authorities.",
+        "boundary": "Sanapura and Hanumanahalli, Koppal district",
+        "period": "October 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "hmp-hc2026-src"
+        ],
+        "locator": "Opening paragraphs",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -4622,6 +4866,32 @@
         "checkedAt": "2026-10-06",
         "claimsSupported": [
           "hampi-pca-2011"
+        ]
+      },
+      {
+        "id": "hmp-homestays-src",
+        "title": "Hampi Illegal Homestays: 250+ Unauthorised Units Found, 53 Officials Under Scanner",
+        "url": "https://newsable.asianetnews.com/karnataka-news/hampi-illegal-homestays-250-unauthorised-units-found-53-officials-under-scanner-articleshow-lypzurp",
+        "publisher": "Asianet Newsable",
+        "publishedAt": "2026-08-07",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "hmp-homestays"
+        ]
+      },
+      {
+        "id": "hmp-hc2026-src",
+        "title": "Karnataka High Court Quashes Demolition Notices After Owners Undertake Not To Carry Out Unlawful Commercial Activities",
+        "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-quashes-24hr-demolition-notices-hampi-homestays-buffer-zone-553700",
+        "publisher": "LiveLaw",
+        "publishedAt": "2026-10-08",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "hmp-hc2026"
         ]
       }
     ],
@@ -4905,6 +5175,20 @@
         "locator": "Opening paragraphs",
         "checkedAt": "2026-10-04",
         "decision": "replace"
+      },
+      {
+        "id": "snt-haat-2026",
+        "text": "ETV Bharat (Nov 2026, in Bengali) reports that the Sonajhuri haat began around 2000 as a small Saturday market of students and Adivasi artisans, now runs six days a week, and is dominated by better-off cloth and jewellery traders from outside. Two government haats nearby say they lose trade to it. The tribunal case was still open.",
+        "boundary": "Sonajhuri haat and nearby government haats",
+        "period": "November 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "snt-haat-2026-src"
+        ],
+        "locator": "Photo-story captions, in Bengali",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -5064,6 +5348,19 @@
           "snt-santal"
         ],
         "reuseNote": "Opinion essay by Boro Baski; attribute by name; do not copy prose"
+      },
+      {
+        "id": "snt-haat-2026-src",
+        "title": "Government haats lose out to the Sonajhuri forest haat (Bengali)",
+        "url": "https://www.etvbharat.com/bn/photos/government-karma-tirtha-haat-is-facing-loss-due-to-illegal-market-in-sonajhuri-forest-at-santiniketan-bolpur-in-birbhum-wbs26111803488",
+        "publisher": "ETV Bharat Bangla",
+        "publishedAt": "2026-11-18",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "snt-haat-2026"
+        ]
       }
     ],
     "sections": {
@@ -6040,6 +6337,20 @@
         "locator": "Abstract, Occupational structure and Overall sustainability paragraphs",
         "checkedAt": "2026-10-04",
         "decision": "replace"
+      },
+      {
+        "id": "dho-cfr",
+        "text": "Land Conflict Watch says forest rights claims for 47 Banni villages were cleared in 2015, but the Maldharis did not receive titles, because the forest and revenue departments could not agree whether the undemarcated grassland is forest or revenue land.",
+        "boundary": "Banni grassland, Kutch",
+        "period": "2015 to 2019",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "dho-cfr-src"
+        ],
+        "locator": "Summary",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -6146,6 +6457,19 @@
         "reuseNote": "Reports figures said to be disclosed in the Gujarat Legislative Assembly; not independently checked.",
         "claimsSupported": [
           "dho-c8"
+        ]
+      },
+      {
+        "id": "dho-cfr-src",
+        "title": "Pastoral Community in Gujarat's Banni Grasslands Demands Titles Recognising Community Forest Rights",
+        "url": "https://www.landconflictwatch.org/conflicts/pastoral-community-in-gujarat-s-banni-grasslands-demands-titles-recognising-community-forest-rights",
+        "publisher": "Land Conflict Watch",
+        "publishedAt": "2019-07-23",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "dho-cfr"
         ]
       }
     ],
@@ -6342,6 +6666,20 @@
         "locator": "Extent of the crisis section",
         "checkedAt": "2026-10-04",
         "decision": "replace"
+      },
+      {
+        "id": "kum-tidal26",
+        "text": "Question of Cities (Aug 2026) says homes in Kumbalangi flood twice daily, that coastal zone rules shut tidal-flood victims out of housing schemes and that compensation is inadequate. Kerala has declared tidal flooding a state-specific disaster, and women's groups in Kumbalangi are measuring and mapping the floods.",
+        "boundary": "Kumbalangi and nearby tidal settlements",
+        "period": "August 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "kum-tidal26-src"
+        ],
+        "locator": "Section on Edakochi, Kumbalangi and Puthenvelikkara",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -6438,6 +6776,19 @@
         "reuseNote": "Attribute.",
         "claimsSupported": [
           "kum-c7"
+        ]
+      },
+      {
+        "id": "kum-tidal26-src",
+        "title": "Kochi: Notes on unequal ecologies of inhabitation",
+        "url": "https://questionofcities.org/kochi-notes-on-unequal-ecologies-of-inhabitation/",
+        "publisher": "Question of Cities",
+        "publishedAt": "2026-08-07",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "kum-tidal26"
         ]
       }
     ],
@@ -6648,6 +6999,20 @@
         "checkedAt": "2026-10-04",
         "decision": "replace",
         "note": "Differences from CEECEC (1989 vs 1991; 70 vs 400 ha) are kept as attributed accounts."
+      },
+      {
+        "id": "hiw-budget",
+        "text": "The Better India (Oct 2026) reports that Maharashtra had an 18% monsoon deficit in 2026 and declared 265 of its 358 tehsils drought-affected. It describes Hiware Bazar's use of drought relief work for trenches and forest, a village plan for 1995 to 2000, and a gram sabha that advises farmers on crops from an annual water budget.",
+        "boundary": "Hiware Bazar and Maharashtra",
+        "period": "October 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "hiw-budget-src"
+        ],
+        "locator": "Opening sections",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -6708,6 +7073,19 @@
         "claimsSupported": [
           "hiw-c8",
           "hiw-c9"
+        ]
+      },
+      {
+        "id": "hiw-budget-src",
+        "title": "Hiware Bazar: How a Maharashtra Village Turned Drought Relief Into Water Security",
+        "url": "https://thebetterindia.com/governance/hiware-bazar-water-budget-drought-playbook-12671541",
+        "publisher": "The Better India",
+        "publishedAt": "2026-10-13",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "hiw-budget"
         ]
       }
     ],
@@ -6937,6 +7315,20 @@
         "locator": "API data: state, sub_indicator, survey and sector fields",
         "checkedAt": "2026-10-06",
         "decision": "retain"
+      },
+      {
+        "id": "pip-reuters",
+        "text": "Reuters (Dec 2026) reports that decades of marble mining have deepened water scarcity, because processing and cutting stone uses large amounts of water and lowers groundwater, while slurry clogs ponds. The district's top official says the mining area has shrunk from about 4,200 to 3,100 hectares. The tree planting is now largely funded by the marble industry.",
+        "boundary": "Piplantri and Rajsamand district",
+        "period": "December 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "pip-reuters-src"
+        ],
+        "locator": "Paragraphs on mining, water and the custom",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -7010,6 +7402,19 @@
         "checkedAt": "2026-10-06",
         "claimsSupported": [
           "piplantri-state-nfhs5"
+        ]
+      },
+      {
+        "id": "pip-reuters-src",
+        "title": "In India's marble belt, a village plants 111 trees for every girl born",
+        "url": "https://www.yahoo.com/news/world/articles/indias-marble-belt-village-plants-101122363.html",
+        "publisher": "Reuters via Yahoo News",
+        "publishedAt": "2026-12-22",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "pip-reuters"
         ]
       }
     ],
@@ -7651,6 +8056,20 @@
         "locator": "sum of 3 parts; Census unit codes 08/110/00545/800522, 08/110/00546/800522, 08/110/00547/800522",
         "checkedAt": "2026-10-06",
         "decision": "retain"
+      },
+      {
+        "id": "jp-tariff26",
+        "text": "IANS (Feb 2026) quotes Jaipur exporter Rajiv Jain, a former chairman of the gem export council, saying that under the new India-US deal the tariff on gems fell to zero while jewellery still attracted 24%. He called the US the largest market for these exports and said the earlier tariffs were a major setback.",
+        "boundary": "Indian gems and jewellery exports; Jaipur industry comment",
+        "period": "February 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "jp-tariff26-src"
+        ],
+        "locator": "Comments from Jaipur industry leaders",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -7850,6 +8269,19 @@
         "checkedAt": "2026-10-06",
         "claimsSupported": [
           "jaipur-pca-2011"
+        ]
+      },
+      {
+        "id": "jp-tariff26-src",
+        "title": "India-U.S. Tariff Deal Seen as Major Boost for Indian Gems and Jewellery Exports",
+        "url": "https://indusbusinessjournal.com/2026/02/india-u-s-tariff-deal-seen-as-major-boost-for-indian-gems-and-jewellery-exports/",
+        "publisher": "IndUS Business Journal (IANS)",
+        "publishedAt": "2026-02-09",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "jp-tariff26"
         ]
       }
     ],
@@ -8096,6 +8528,20 @@
         ],
         "locator": "Dated article body",
         "checkedAt": "2026-10-06",
+        "decision": "omit"
+      },
+      {
+        "id": "su-metro-dec",
+        "text": "Loktej (1 Dec 2026) reports that passenger service on the 8.5 km Dream City to Althan Tenament metro section is now expected in March 2027, after a mandatory safety inspection. An October report had expected it around Diwali.",
+        "boundary": "Dream City to Althan Tenament, Surat Metro",
+        "period": "1 December 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "su-metro-dec-src"
+        ],
+        "locator": "Opening paragraphs",
+        "checkedAt": "2026-12-31",
         "decision": "retain"
       }
     ],
@@ -8254,6 +8700,19 @@
         "claimsSupported": [
           "surat-metro-oct3"
         ]
+      },
+      {
+        "id": "su-metro-dec-src",
+        "title": "Surat: Metro likely to start in March 2027",
+        "url": "https://english.loktej.com/article/35334/surat--metro-likely-to-start-in-march-2027--pm-modi-may-inaugurate-the-first-route",
+        "publisher": "Loktej",
+        "publishedAt": "2026-12-01",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "su-metro-dec"
+        ]
       }
     ],
     "sections": {
@@ -8262,7 +8721,7 @@
       "people": "An undated lockdown-era brief hosted by IIM Bangalore describes workers arriving from multiple Indian states and Gujarat districts for textiles, dyeing, construction and diamond work, often on contract or daily wages. Scroll and PARI give more specific accounts of young men from Odisha's Ganjam district running powerlooms and becoming stranded without work during the 2020 lockdown. These sources describe a labour system and particular groups, not a current city-wide demographic count.",
       "livelihoods": "Diamond and textile work are the two anchors. The Indian Express (Aug 2024) reported job losses and salary cuts in Surat's diamond units, on which more than 10 lakh livelihoods depend, and said 62 diamond polishers had died in the previous 16 months amid the distress; The Hindu reported a global slowdown hitting the sector. PARI reports that powerloom work carries serious injury and death risks, quoting a loom master from Ganjam who said he had conducted 27 funerals in one year.",
       "tensions": "Flooding on the Tapi is the documented risk. SANDRP, an advocacy network, cited a Gujarat government damage estimate of over Rs 21,000 crore for the August 2006 flood and argued it was preventable through earlier releases from Ukai dam. A ReliefWeb project summary says post-1970 water demand and floodplain development reduced river flow, leaving dam managers to maximise storage in the monsoon, and that embankments, bridges and landfills aggravated urban flooding. Migrant workers' exposure to job loss is the second thread, in the diamond downturn of 2024.",
-      "existingResponses": "A World Bank pre-appraisal document proposed flood-resilience work along the Tapi and stronger municipal capacity, with Surat Municipal Corporation and the Tapi River Front Development Corporation named as implementing agencies. This describes the proposal at that stage, not a confirmed present-day construction or completion status. ReliefWeb describes an end-to-end early warning system for Ukai and local floods; that account does not establish how the system performs today.\n\nDivya Bhaskar reported on 3 October 2026 that inauguration of the Dream City-Althan elevated Surat Metro route was expected around Diwali-November. It did not report the route as open. This is a dated press expectation, not an official opening confirmation.",
+      "existingResponses": "A World Bank pre-appraisal document proposed flood-resilience work along the Tapi and stronger municipal capacity, with Surat Municipal Corporation and the Tapi River Front Development Corporation named as implementing agencies. This describes the proposal at that stage, not a confirmed present-day construction or completion status. ReliefWeb describes an end-to-end early warning system for Ukai and local floods; that account does not establish how the system performs today.\n\nLoktej (1 Dec 2026) reports that passenger service on the 8.5 km Dream City to Althan Tenament metro section is now expected in March 2027, after a mandatory safety inspection. An October report had expected it around Diwali. This is a dated press expectation, not an official opening date.",
       "contribution": "A factory downturn reaches the rented room. These choices are suggestions grounded in the accounts above. They do not imply that a local organisation is accepting volunteers or that any task has community approval."
     },
     "sectionClaimIds": {
@@ -8289,7 +8748,7 @@
       "existingResponses": [
         "su-5",
         "su-9",
-        "surat-metro-oct3"
+        "su-metro-dec"
       ],
       "contribution": [
         "su-6",
@@ -8587,6 +9046,20 @@
         ],
         "locator": "single Census row; Census unit codes 23/439/03543/802273",
         "checkedAt": "2026-10-06",
+        "decision": "retain"
+      },
+      {
+        "id": "in-panel",
+        "text": "ETV Bharat (Oct 2026) reports that a judicial commission found delays of up to 859 days in tenders for replacing old water and sewer pipes contributed to deaths from contaminated drinking water in Bhagirathpura. It blamed red tape and administrative laxity in the municipal corporation and said timely replacement could have prevented the incident.",
+        "boundary": "Bhagirathpura, Indore",
+        "period": "report of October 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "in-panel-src"
+        ],
+        "locator": "Opening paragraphs",
+        "checkedAt": "2026-12-31",
         "decision": "retain"
       }
     ],
@@ -8901,6 +9374,19 @@
         "checkedAt": "2026-10-06",
         "claimsSupported": [
           "indore-pca-2011"
+        ]
+      },
+      {
+        "id": "in-panel-src",
+        "title": "Indore Water-Linked Deaths Preventable, Pipeline Tender Delays Contributed To Tragedy: Judicial Panel",
+        "url": "https://www.etvbharat.com/en/state/indore-water-linked-deaths-preventable-pipeline-tender-delays-contributed-to-tragedy-says-judicial-panel-enn26100105229",
+        "publisher": "ETV Bharat",
+        "publishedAt": "2026-10-01",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "in-panel"
         ]
       }
     ],
@@ -9800,6 +10286,20 @@
         "locator": "single Census row; Census unit codes 09/197/00996/801235",
         "checkedAt": "2026-10-06",
         "decision": "retain"
+      },
+      {
+        "id": "va-ropeway-dec",
+        "text": "Asianet Newsable (30 Dec 2026) reports that the 3.85 km ropeway is about 98% built and not yet open. Its project director says it was planned to ease the city's persistent traffic congestion.",
+        "boundary": "Cantt to Godowlia ropeway, Varanasi",
+        "period": "30 December 2026",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "va-ropeway-dec-src"
+        ],
+        "locator": "Opening paragraphs",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -10048,6 +10548,19 @@
         "checkedAt": "2026-10-06",
         "claimsSupported": [
           "varanasi-pca-2011"
+        ]
+      },
+      {
+        "id": "va-ropeway-dec-src",
+        "title": "Varanasi Ropeway To Fine Passengers For Spitting Gutka, Paan Inside Cabins",
+        "url": "https://newsable.asianetnews.com/india/varanasi-ropeway-to-fine-passengers-for-spitting-gutka-paan-inside-cabins-articleshow-0vngaf2",
+        "publisher": "Asianet Newsable",
+        "publishedAt": "2026-12-30",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "va-ropeway-dec"
         ]
       }
     ],
@@ -10805,6 +11318,20 @@
         "locator": "single Census row; Census unit codes 05/060/00304/800309",
         "checkedAt": "2026-10-06",
         "decision": "retain"
+      },
+      {
+        "id": "de-elevated",
+        "text": "The Wire (Dec 2025) says planned elevated roads along the Rispana and Bindal would, by the government's own estimate, need at least 2,600 homes demolished and 3,400 trees felled. It says construction, encroachment and dumping over decades have already badly damaged both rivers.",
+        "boundary": "Rispana and Bindal rivers, Dehradun",
+        "period": "December 2025",
+        "kind": "reporting",
+        "confidence": "medium",
+        "sourceIds": [
+          "de-elevated-src"
+        ],
+        "locator": "Section \"Dehradun's elevated roads project\"",
+        "checkedAt": "2026-12-31",
+        "decision": "retain"
       }
     ],
     "sources": [
@@ -10974,6 +11501,19 @@
         "checkedAt": "2026-10-06",
         "claimsSupported": [
           "dehradun-pca-2011"
+        ]
+      },
+      {
+        "id": "de-elevated-src",
+        "title": "Amid Rising Ecological Disasters, Questions Abound About Dehradun's Proposed Elevated Roads Project",
+        "url": "https://thewire.in/environment/amid-rising-ecological-disasters-questions-abound-about-dehraduns-proposed-elevated-roads-project",
+        "publisher": "The Wire",
+        "publishedAt": "2025-12-24",
+        "type": "reporting",
+        "checkedAt": "2026-12-31",
+        "reuseNote": "Attribute; summarise in own words",
+        "claimsSupported": [
+          "de-elevated"
         ]
       }
     ],

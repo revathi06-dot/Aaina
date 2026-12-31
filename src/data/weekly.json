@@ -1,0 +1,89 @@
+{
+ "weeks": [
+  {
+   "date": "2026-12-31",
+   "places": {
+    "mumbai": {
+     "aqi": 126,
+     "station": "Mazgaon, Mumbai - IITM"
+    },
+    "bengaluru": {
+     "aqi": 101,
+     "station": "City Railway Station, Bengaluru - KSPCB"
+    },
+    "delhi": {
+     "aqi": 330,
+     "station": "Mundka, Delhi - DPCC"
+    },
+    "kolkata": {
+     "aqi": 206,
+     "station": "Fort William, Kolkata - WBPCB"
+    },
+    "chennai": {
+     "aqi": 56,
+     "station": "Arumbakkam, Chennai - TNPCB"
+    },
+    "hyderabad": {
+     "aqi": 61,
+     "station": "Somajiguda, Hyderabad - TSPCB"
+    },
+    "jaipur": {
+     "aqi": 120,
+     "station": "Police Commissionerate, Jaipur - RSPCB"
+    },
+    "surat": {
+     "aqi": 116,
+     "station": "Katargam, Surat - Nexteng Enviro"
+    },
+    "indore": {
+     "aqi": 54,
+     "station": "Residency Area, Indore - IMC"
+    },
+    "kochi": {
+     "aqi": 58,
+     "station": "Udyogamandal, Eloor - Kerala PCB"
+    },
+    "varanasi": {
+     "aqi": 88,
+     "station": "Maldahiya, Varanasi - UPPCB"
+    },
+    "bhubaneswar": {
+     "aqi": 117,
+     "station": "Patia, Bhubaneswar - OSPCB"
+    },
+    "dehradun": {
+     "aqi": 140,
+     "station": "Doon University, Dehradun - UKPCB"
+    },
+    "gangtok": {
+     "aqi": 33,
+     "station": "Zero Point GICI, Gangtok - SSPCB"
+    },
+    "shantiniketan": {
+     "aqi": 91,
+     "station": "PCBL Residential Complex, Durgapur - WBPCB"
+    },
+    "mawlynnong": {
+     "aqi": 44,
+     "station": "Lumpyngngad, Shillong - Meghalaya PCB"
+    },
+    "majuli": {
+     "aqi": 67,
+     "station": "Girls College, Sivasagar - PCBA"
+    },
+    "kumbalangi": {
+     "aqi": 58,
+     "station": "Udyogamandal, Eloor - Kerala PCB"
+    },
+    "hiware-bazar": {
+     "aqi": 102,
+     "station": "Tarakpur, Ahmednagar - MPCB"
+    },
+    "piplantri": {
+     "aqi": 77,
+     "station": "Dhoinda, Rajsamand - RSPCB"
+    }
+   }
+  }
+ ]
+}

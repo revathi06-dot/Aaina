@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import {DimensionAnalysis} from './DimensionAnalysis';
+import {LivePanel} from './LivePanel';
 import atmosphere from '../data/place-atmosphere.json';
 import {PlaceAtmosphere} from './PlaceAtmosphere';
 import {Wordmark} from './Wordmark';
@@ -58,8 +59,9 @@ export const EvidenceProfile: React.FC<Props> = ({ place, evidence, onBack, isSa
         {hasIdentityOpening(place.id)&&canSpeak&&<><button onClick={narrate} className="text-sm border rounded px-3 py-2">{speaking?'Stop narration':'Hear this place'}</button><span className="text-xs">Synthetic voice prototype · no autoplay · spoken quality not yet reviewed</span></>}
         {hasLongSections && <button onClick={() => setDeepRead(!deepRead)} className="flex items-center gap-2 px-4 py-2 border border-[#8C2D19] rounded-lg text-sm text-[#8C2D19]"><BookOpen size={16} />{deepRead ? 'Short reading' : 'Full reading'}</button>}
         <button onClick={() => onOpenCompareWith(place)} className="inline-flex items-center gap-2 text-sm text-[#554C3F]"><ArrowRightLeft size={16}/>Compare places</button>
-        <span className="text-xs text-[#736B5E]">Sources checked {checkedAt}</span>
+        <span className="text-xs text-[#736B5E]">Latest source check {checkedAt}</span>
       </div>
+      <LivePanel place={place}/>
       <DimensionAnalysis placeId={place.id} evidence={evidence}/>
       {usedSources.length > 0 && <section className="world-sources mt-9 pt-6 border-t border-[#E8DFC8]"><h2 className="font-serif text-2xl mb-4">Sources</h2><ul className="space-y-3 text-sm">{usedSources.map(s => <li key={s.id}><a href={s.url} target="_blank" rel="noopener noreferrer" className="text-[#8C2D19] underline">{s.title}</a><p className="text-xs text-[#736B5E] mt-1">{s.publisher}{s.publishedAt ? ' · '+s.publishedAt : ''} · checked {s.checkedAt}</p></li>)}</ul></section>}
     </div>
