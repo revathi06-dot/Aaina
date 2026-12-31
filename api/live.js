@@ -1,4 +1,4 @@
-import {readStations, readAlerts} from './feeds.js';
+import {readStations, readAlerts} from './_feeds.js';
 
 // One shared answer for every place, cached for 15 minutes, so the government servers are asked rarely.
 // If a feed is down its value is null and the page says so.

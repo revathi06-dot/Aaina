@@ -1,7 +1,7 @@
 // Weekly refresh: saves each place's air quality reading, checks source links, lists claims due for review.
 // It never changes a claim or a root cause. Run: node scripts/weekly.mjs
 import fs from 'node:fs';
-import {readStations} from '../api/feeds.js';
+import {readStations} from '../api/_feeds.js';
 import {nearestStation} from '../src/utils/nearest.js';
 
 const read = f => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), 'utf8'));
