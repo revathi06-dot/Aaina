@@ -16,19 +16,10 @@ Many sites block automated checks, so open these before treating them as broken.
 - 403 https://citizenmatters.in/pallikaranai-marshs-zone-of-influence-threat-or-shield-for-south-chennai/
 - 403 https://data.opencity.in/dataset/699b7b8d-3813-4e44-8d70-cfdf1414ee85/resource/ee584e22-2c78-4a54-9054-74db776a9a53/download/economic_survey_2025-26_english_finalmpdf_1772796504.pdf
 - 403 https://english.loktej.com/article/35334/surat--metro-likely-to-start-in-march-2027--pm-modi-may-inaugurate-the-first-route
-- 403 https://indianexpress.com/article/cities/ahmedabad/job-losses-and-salary-cuts-hit-surat-diamond-hub-distress-pushes-workers-to-brink-9508555/
-- 403 https://indianexpress.com/article/cities/chennai/tamil-nadu-floods-oil-spill-cm-m-k-stalin-9080343/
-- 403 https://indianexpress.com/article/explained/delhi-dehradun-expressway-11-km-wildlife-corridor-10635186/
-- 403 https://indianexpress.com/article/explained/explained-how-vijayanagara-became-karnatakas-31st-district-7184643/
-- 403 https://indianexpress.com/article/express-sunday-eye/hanging-by-a-thread-5615364/
-- 403 https://indianexpress.com/article/india/train-to-sikkim-sevoke-rangpo-railway-project-tunnel-breakthrough-commissioning-2027-10590537/
-- 403 https://indianexpress.com/article/political-pulse/political-history-ladakh-decades-agitation-gave-ut-status-statehood-demand-10276785/
-- 403 https://newint.org/poverty/2024/children-ganges-boatmen-indias-varanasi
 - 403 https://pressinstitute.in/vidura/more-tourists-more-garbage-leh-needs-a-waste-management-policy/
 - 403 https://rsis.ramsar.org/RISapp/files/RISrep/IN1208RIS.pdf
 - 403 https://scroll.in/article/1005716/delhi-master-plan-2041-a-half-step-forward-for-unauthorised-colonies-but-more-is-needed
 - 403 https://scroll.in/article/1063645/land-erosion-forest-loss-could-end-centuries-old-craft-of-boat-making-on-assams-majuli-island
-- 403 https://scroll.in/article/997495/a-judgement-of-the-national-green-tribunal-has-restored-the-maldharis-right-to-banni-grasslands
 - 403 https://setac.onlinelibrary.wiley.com/doi/10.1897/09-073.1
 - 403 https://thedcn.news/mumbai/dharavi-redevelopment-survey-covers-91000-slums/
 - 403 https://timesofindia.indiatimes.com/city/bhubaneswar/neglect-urban-devpt-threaten-many-ancient-temples-in-old-town/articleshow/120388215.cms
@@ -55,7 +46,6 @@ Many sites block automated checks, so open these before treating them as broken.
 - 403 https://timesofindia.indiatimes.com/city/madurai/opd-services-at-aiims-madurai-from-jan-1-centre-to-hc/articleshow/134318657.cms
 - 403 https://timesofindia.indiatimes.com/city/madurai/vaigai-choked-by-sewage-at-77-points-2500-crore-overhaul-under-way/articleshow/128726687.cms
 - 403 https://timesofindia.indiatimes.com/city/mumbai/mumbai-railway-commuter-deaths-dip-7-in-2025-but-remain-high/articleshow/126324824.cms
-- 403 https://whc.unesco.org/en/list/1375/
 - 403 https://whc.unesco.org/en/list/241/
 - 403 https://www.britannica.com/place/Bangalore-India
 - 403 https://www.britannica.com/place/Chennai
@@ -73,11 +63,16 @@ Many sites block automated checks, so open these before treating them as broken.
 - 403 https://www.britannica.com/topic/Cochin-Jews
 - 403 https://www.divyabhaskar.co.in/local/gujarat/surat/news/surat-metro-launch-dream-city-althan-pm-modi-inauguration-139237811.html
 - 403 https://www.ghmc.gov.in/City_History.aspx
+- 403 https://www.groundreport.in/states-madhya-pradesh/indores-costliest-water-from-narmada-is-putting-financial-burden-on-the-municipality-6855359/
 - 403 https://www.iimb.ac.in/node/7763
 - 403 https://www.iranicaonline.org/articles/jaipur/
 - 403 https://www.tandfonline.com/doi/abs/10.1080/14672715.2016.1224129
 - 403 https://www.tandfonline.com/doi/full/10.1080/24749508.2023.2182067
 - 403 https://www.theguardian.com/global-development/2018/oct/11/my-daughters-memory-indian-village-where-every-girls-life-is-celebrated-trees-planted-piplantri-rajasthan
+- 406 https://reliefweb.int/report/india/india-end-end-early-warning-system-ukai-and-local-floods-surat-city
+- TimeoutError https://www.orissapost.com/odisha-naveen-grants-land-ownership-certificates-to-65000-slum-dwellers/
+- TypeError https://actascientific.com/ASWH/pdf/ASWH-04-0442.pdf
+- TypeError https://bcaf.org.in/rabindranath-and-santals-a-legacy-of-coexistence/
 - TypeError https://censusindia.gov.in/nada/index.php/catalog/6194
 - TypeError https://censusindia.gov.in/nada/index.php/catalog/6251
 - TypeError https://censusindia.gov.in/nada/index.php/catalog/6281
@@ -113,16 +108,21 @@ Many sites block automated checks, so open these before treating them as broken.
 - TypeError https://dcmsme.gov.in/dips/DIPSR%20-%20DEHRADUN.pdf
 - TypeError https://dcmsme.gov.in/dips/frorma%20-%20dips%20-%20Indore.pdf
 - TypeError https://dcmsme.gov.in/dips/wb-BIRBHUM1.pdf
+- TypeError https://intach-anegundihampi.org/
 - TypeError https://ladakh.gov.in/l-g-vk-saxena-orders-strict-ban-on-single-use-plastics-and-littering-across-ladakh/
 - TypeError https://ladakh.nic.in/ladakh-autonomous-hill-development-council-leh/
+- TypeError https://ladakhpashmina.org/about/herders-cooperative/
 - TypeError https://majuli.assam.gov.in/about-district/district-glance
 - TypeError https://ncert.nic.in/textbook/pdf/lehs203.pdf
 - TypeError https://rmc.nic.in/jagaMission.html
 - TypeError https://tnswa.tn.gov.in/ramsar-site-information.php?token=Pallikaranai-Marsh-Reserve-Forest
 - TypeError https://transport.rajasthan.gov.in/content/dam/transport/metro/Business%20with%20Us/Tenders%20Archive/Tender-2026/Jun-2026/RFP_Track%20Work%20of%20Phase%201C%20%26%201D%20project_17.06.2026.pdf
 - TypeError https://tribal.nic.in/WriteReadData/CMS/Documents/201306110208002203443DemographicStatusofScheduledTribePopulationofIndia.pdf
+- TypeError https://web.matrixnews.in/news/ces7kyot5ral6/ladakh-centre-talks-await-reconstitution-of-committee
+- TypeError https://www.ipsnews.net/2024/10/with-climate-change-government-apathy-who-should-keralas-fishworkers-turn-to/
 - TypeError https://www.swak.kerala.gov.in/images/downloads/MAP_Vembanad%20Kol%20Rev%20May%202017(1).pdf
 - TypeError https://www.telangana.gov.in/wp-content/uploads/2026/08/Socio-Economic-Outlook-2025.pdf
+- TypeError https://www.thesikkimchronicle.com/gangtok-faces-water-shortage-amid-50-drop-in-source-discharge/
 
 ## Claims last checked more than 90 days ago, by place
 
